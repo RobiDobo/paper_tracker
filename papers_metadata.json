@@ -1,11 +1,38 @@
 [
     {
-        "title": "Experimental Evaluation of the Effects of Antenna Radiation Characteristics on Heart Rate Monitoring Radar Systems",
-        "abstract": "This paper presents an experimental study to evaluate the effects of antenna radiation parameters on the detection capabilities of a 2.4 GHz Doppler radar used in non-contact heart rate monitoring systems. Four different types of patch antennas and array configurations were implemented on both the transmitter and receiver sides. Extensive experiments using a linear actuator were performed and several interesting and nontrivial results were reported. It is shown that using a linearly polarized single patch antenna at the transmitter and a circularly polarized antenna array at the receiver results in the highest signal quality and system performance. Proof-of-concept experiments on human subjects further validated the suggested results. It was also shown that using the recommended antenna arrangement will boost the heart rate detection accuracy of the radar by an average of 11%.",
-        "doi": "10.1109/TAP.2017.2694861",
+        "title": "Computer Modelling of Bioheat Transfer for the Analysis of Brightness Temperature Distributions",
+        "abstract": "This paper presents a comprehensive computer simulation of thermal processes in multilayered biological tissues for the analysis of luminance temperature distributions recorded by microwave radiometry. A mathematical model combining the bioheat transfer equation with the electrodynamic description of electromagnetic field propagation in an inhomogeneous medium has been developed. The model accounts for variations in the thermophysical and dielectric properties of tissues, as well as convective heat exchange with the environment. A parametric analysis was performed to investigate the effects of ambient temperature, heat transfer coefficient, and tissue thermal conductivity on brightness temperature formation. Computational experiments revealed a clear linear dependence of the radiometric signal on both external and internal parameters. It was found that an increase in air temperature by 8 °C causes a shift in the brightness temperature by about 2 °C, which exceeds the typical error of the microwave radiometry method and emphasises the need for strict temperature control of the measurement conditions. The developed software system was validated against analytical solutions and experimental data, confirming the accuracy of the calculated temperature fields to within 0.1 °C. The obtained results lay the groundwork for refining heat transfer models in biological tissues, improving the accuracy of non-invasive thermodiagnostic methods, and integrating computer modelling with machine learning algorithms to enable the automated interpretation of radiometric data.",
+        "doi": null,
         "pmcid": null,
-        "arxiv_id": "1801.00484",
-        "pdf_url": "https://arxiv.org/pdf/1801.00484",
+        "arxiv_id": "2510.16215",
+        "pdf_url": "https://arxiv.org/pdf/2510.16215.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "UAV-Based Remote Sensing of Soil Moisture Across Diverse Land Covers: Validation and Bayesian Uncertainty Characterization",
+        "abstract": "High-resolution soil moisture (SM) observations are critical for agricultural monitoring, forestry management, and hazard prediction, yet current satellite passive microwave missions cannot directly provide retrievals at tens-of-meter spatial scales. Unmanned aerial vehicle (UAV) mounted microwave radiometry presents a promising alternative, but most evaluations to date have focused on agricultural settings, with limited exploration across other land covers and few efforts to quantify retrieval uncertainty. This study addresses both gaps by evaluating SM retrievals from a drone-based Portable L-band Radiometer (PoLRa) across shrubland, bare soil, and forest strips in Central Illinois, U.S., using a 10-day field campaign in 2024. Controlled UAV flights at altitudes of 10 m, 20 m, and 30 m were performed to generate brightness temperatures (TB) at spatial resolutions of 7 m, 14 m, and 21 m. SM retrievals were carried out using multiple tau-omega-based algorithms, including the single channel algorithm (SCA), dual channel algorithm (DCA), and multi-temporal dual channel algorithm (MTDCA). A Bayesian inference framework was then applied to provide probabilistic uncertainty characterization for both SM and vegetation optical depth (VOD). Results show that the gridded TB distributions consistently capture dry-wet gradients associated with vegetation density variations, and spatial correlations between polarized observations are largely maintained across scales. Validation against in situ measurements indicates that PoLRa derived SM retrievals from the SCAV and MTDCA algorithms achieve unbiased root-mean-square errors (ubRMSE) generally below 0.04 m3/m3 across different land covers. Bayesian posterior analyses confirm that reference SM values largely fall within the derived uncertainty intervals, with mean uncertainty ranges around 0.02 m3/m3 and 0.11 m3/m3 for SCA and DCA related retrievals.",
+        "doi": "10.1109/TGRS.2025.3640553",
+        "pmcid": null,
+        "arxiv_id": "2506.05572",
+        "pdf_url": "https://arxiv.org/pdf/2506.05572.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "Microwave electrometry with multi-photon coherence in Rydberg atoms",
+        "abstract": "A scheme for measurement of microwave (MW) electric field is proposed via multi-photon coherence in Rydberg atoms. It is based on the three-photon electromagnetically induced absorption (TPEIA) spectrum. In this process, the multi-photon produces a narrow absorption peak, which has a larger magnitude than the electromagnetically induced transparency (EIT) peak under the same conditions. The TPEIA peak is sensitive to MW fields, and can be used to measure MW electric field strength. It is interesting to find that the magnitude of TPEIA peaks shows a linear relationship with the MW field strength. The simulation results show that the minimum detectable strength of the MW fields is about 1/10 that based on an common EIT effect, and the probe sensitivity is improved by about 4 times. Furthermore, the MW sensing based on three-photon coherence shows a broad tunability, and the scheme may be useful for designing novel MW sensing devices.",
+        "doi": null,
+        "pmcid": null,
+        "arxiv_id": "2302.07424",
+        "pdf_url": "https://arxiv.org/pdf/2302.07424.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "Ultrasonic and Electromagnetic Sensors for Downhole Reservoir Characterization",
+        "abstract": "The current work covers the evaluation of ultrasonic and electromagnetic (EM) techniques applied to temperature measurement and flow characterization for Enhanced Geothermal System (EGS). We have evaluated both ultrasonic techniques and microwave radiometry for temperature gradient and profile measurements. A waveguide-based ultrasonic probe was developed to measure the temperature gradient. A statistic approach on estimating the average grain size via spectral analysis of the scattered ultrasonic signals is introduced. For directional temperature measurement, different microwave antenna designs are compared numerically and an array loop antenna design is selected for further development. Finally techniques to characterize the porosity and permeability of a hot dry rock resource are presented.",
+        "doi": null,
+        "pmcid": null,
+        "arxiv_id": "2007.00191",
+        "pdf_url": "https://arxiv.org/pdf/2007.00191.pdf",
         "status": "ready_to_download"
     }
 ]

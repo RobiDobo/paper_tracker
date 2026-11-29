@@ -1,4 +1,4 @@
-abs:"antenna array" OR abs:"pixel antenna" OR abs:"Vivaldi antenna" OR abs:"wearable antenna"
-abs:"microstrip antenna" OR abs:"slot antenna" OR abs:"metasurface antenna" OR abs:"reconfigurable antenna"
-abs:"broadband antenna" OR abs:"multiband antenna" OR abs:"circularly polarized antenna" OR abs:"miniaturized antenna"
-PUB_TYPE:"Journal Article" AND (abs:"wearable antenna" OR abs:"electromagnetic dosimeter" OR abs:"SAR sensor" OR abs:"RF sensor")
+abs:"E-field probe" OR abs:"RF calibration" OR abs:"SAR measurement" OR abs:"dosimetry uncertainty"
+abs:"near-field scanning" OR abs:"antenna calibration" OR abs:"RF field exposure" OR abs:"dielectric phantom"
+abs:"microwave radiometry" OR abs:"RF sensor calibration" OR abs:"electromagnetic dosimetry" OR abs:"probe sensitivity"
+"RF dosimetry" OR "personal exposure" OR "wearable EMF sensor" OR "SAR assessment"
