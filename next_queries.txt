@@ -1,4 +1,4 @@
-abs:"RF calibration" OR abs:"electric field probe" OR abs:"SAR measurement"
-abs:"bolometer" OR abs:"power sensor calibration" OR abs:"dosimeter calibration"
-abs:"anechoic chamber" OR abs:"antenna factor" OR abs:"isotropic sensor"
-(PUB_TYPE:"Journal Article") AND (TITLE_ABBR:"IEEE" OR JOURNAL:"Radiation Protection Dosimetry" OR JOURNAL:"Bioelectromagnetics") AND (ABS:"personal dosimeter" OR ABS:"electromagnetic field" OR ABS:"SAR sensor" OR ABS:"exposure meter")
+abs:"antenna array" OR abs:"pixel antenna" OR abs:"Vivaldi antenna" OR abs:"wearable antenna"
+abs:"microstrip antenna" OR abs:"slot antenna" OR abs:"metasurface antenna" OR abs:"reconfigurable antenna"
+abs:"broadband antenna" OR abs:"multiband antenna" OR abs:"circularly polarized antenna" OR abs:"miniaturized antenna"
+PUB_TYPE:"Journal Article" AND (abs:"wearable antenna" OR abs:"electromagnetic dosimeter" OR abs:"SAR sensor" OR abs:"RF sensor")
