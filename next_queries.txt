@@ -1,4 +1,4 @@
-abs:"calibration technique" OR abs:"probe calibration" OR abs:"antenna factor measurement"
-abs:"isotopic E-field probe" OR abs:"electromagnetic dosimeter" OR abs:"SAR measurement"
-abs:"vector network analyzer calibration" OR abs:"reflection coefficient measurement" OR abs:"radiation pattern measurement"
-PUB_TYPE:"Journal Article" AND (abs:"wearable dosimeter" OR abs:"personal electromagnetic exposure" OR abs:"RF dosimetry")
+abs:"broadband antenna" OR abs:"miniature antenna" OR abs:"conformal antenna" OR abs:"wearable antenna"
+abs:"RF sensor" OR abs:"EMF dosimeter" OR abs:"E-field probe" OR abs:"electromagnetic field sensor"
+abs:"patch antenna" OR abs:"Vivaldi antenna" OR abs:"slot antenna" OR abs:"antenna array"
+"wearable" AND "dosimeter" AND "radio frequency" AND "antenna" AND "sensor"
