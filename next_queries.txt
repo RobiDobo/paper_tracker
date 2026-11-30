@@ -1,4 +1,4 @@
-abs:"broadband antenna" OR abs:"miniature antenna" OR abs:"conformal antenna" OR abs:"wearable antenna"
-abs:"RF sensor" OR abs:"EMF dosimeter" OR abs:"E-field probe" OR abs:"electromagnetic field sensor"
-abs:"patch antenna" OR abs:"Vivaldi antenna" OR abs:"slot antenna" OR abs:"antenna array"
-"wearable" AND "dosimeter" AND "radio frequency" AND "antenna" AND "sensor"
+abs:"wearable dosimeter" OR abs:"flexible circuit" OR abs:"energy harvesting"
+abs:"low-power" OR abs:"wearable sensor" OR abs:"power management integrated circuit"
+abs:"wireless sensor node" OR abs:"personal exposure" OR abs:"wearable IoT"
+"wearable" AND "electromagnetic field" AND "dosimeter"
