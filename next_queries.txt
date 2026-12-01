@@ -1,4 +1,4 @@
-abs:"wearable dosimeter" OR abs:"flexible circuit" OR abs:"energy harvesting"
-abs:"low-power" OR abs:"wearable sensor" OR abs:"power management integrated circuit"
-abs:"wireless sensor node" OR abs:"personal exposure" OR abs:"wearable IoT"
-"wearable" AND "electromagnetic field" AND "dosimeter"
+abs:"RF dosimeter" OR abs:"personal EMF exposure" OR abs:"field strength measurement"
+abs:"digital signal processing" OR abs:"peak detection" OR abs:"RMS power" OR abs:"decimation"
+abs:"embedded DSP" OR abs:"low-power signal processing" OR abs:"spectral estimation"
+"RF dosimetry" AND "wearable sensor" AND "monitoring"
