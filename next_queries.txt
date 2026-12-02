@@ -1,4 +1,4 @@
-abs:"RF dosimeter" OR abs:"personal EMF exposure" OR abs:"field strength measurement"
-abs:"digital signal processing" OR abs:"peak detection" OR abs:"RMS power" OR abs:"decimation"
-abs:"embedded DSP" OR abs:"low-power signal processing" OR abs:"spectral estimation"
-"RF dosimetry" AND "wearable sensor" AND "monitoring"
+abs:"near-field" OR abs:"probe calibration" OR abs:"field-to-voltage" OR abs:"SAR measurement"
+abs:"EMC" OR abs:"E-field sensor" OR abs:"standard field" OR abs:"uncertainty analysis"
+abs:"anisotropic" OR abs:"isotropicity" OR abs:"probe sensitivity" OR abs:"calibration phantom"
+"personal dosimeter" AND "microwave" AND "calibration" AND "wearable"
