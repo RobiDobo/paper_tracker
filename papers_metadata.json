@@ -1,1 +1,20 @@
-[]
+[
+    {
+        "title": "Sub- μ W Battery-Less and Oscillator-Less Wi-Fi Backscattering Transmitter Reusing RF Signal for Harvesting, Communications, and Motion Detection",
+        "abstract": "In this paper, a sub-uW power 802.11b backscattering transmitter is presented to enable reuse of the same incident wave for three purposes: RF harvesting, backscattering communications and position/motion sensing. The removal of the battery and any off-chip motion sensor (e.g., MEMS) enables unprecedented level of miniaturization and ubiquity, unrestricted device lifespan, low fabrication and maintenance cost. The uW power wall for WiFi transmitters is broken for the first time via local oscillator elimination, as achieved by extracting its frequency through second-order intermodulation of a twotone incident wave. The two-tone scheme also enables a cumulative harvesting/transmission/sensing sensitivity down to Pmin -19 dBm. Position/motion sensing is enabled by using the harvested voltage as a proxy for the Received Signal Strength (RSS), allowing to sense the chip location with respect to the tone generator(s) shared across tags in indoor neighborhoods.",
+        "doi": "10.1109/JSSC.2024.3492390",
+        "pmcid": null,
+        "arxiv_id": "2508.05479",
+        "pdf_url": "https://arxiv.org/pdf/2508.05479",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "On the comparison of energy sources: feasibility of radio frequency and ambient light harvesting",
+        "abstract": "With growing interest in multi source energy harvesting including integrated microchips we propose a comparison of radio frequency (RF) and solar energy sources in a typical city. Harvesting devices for RF and solar energy will be competing for space of a compact micro or nano device as well as for orientation with respect to the energy source. This is why it is important to investigate importance of every source of energy and make a decision whether it will be worthwhile to include such harvesters. We considered theoretically possible irradiance by RF signal in different situations, typical for the modern urban environment and compared it with ambient solar energy sources available through the night, including moon light.   Our estimations show that solar light energy dominates by far margin practically all the time, even during the night, if there is a full moon in the absence of clouds. At the same time, in the closed compartments or at the new moon RF harvesting can be beneficial as a source of \"free\" energy.",
+        "doi": "10.1016/j.renene.2015.03.065",
+        "pmcid": null,
+        "arxiv_id": "1510.08327",
+        "pdf_url": "https://arxiv.org/pdf/1510.08327",
+        "status": "ready_to_download"
+    }
+]

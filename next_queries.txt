@@ -1,4 +1,4 @@
-abs:"near-field" OR abs:"probe calibration" OR abs:"field-to-voltage" OR abs:"SAR measurement"
-abs:"EMC" OR abs:"E-field sensor" OR abs:"standard field" OR abs:"uncertainty analysis"
-abs:"anisotropic" OR abs:"isotropicity" OR abs:"probe sensitivity" OR abs:"calibration phantom"
-"personal dosimeter" AND "microwave" AND "calibration" AND "wearable"
+abs:"broadband antenna" OR abs:"Vivaldi antenna" OR abs:"miniature sensor array" OR abs:"flexible antenna"
+abs:"E-field probe" OR abs:"near-field measurement" OR abs:"calibrated sensor" OR abs:"electromagnetic dosimetry"
+abs:"RF harvesting" OR abs:"rectenna array" OR abs:"wearable antenna" OR abs:"low-power RF sensing"
+"personal dosimeter" AND ("antenna" OR "sensor") AND "wearable"
