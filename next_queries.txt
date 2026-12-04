@@ -1,4 +1,4 @@
-abs:"wideband antenna" OR abs:"Vivaldi antenna" OR abs:"conformal antenna array"
-abs:"near-field probe" OR abs:"E-field sensor" OR abs:"RF dosimeter"
-abs:"metasurface antenna" OR abs:"flexible rectenna" OR abs:"electromagnetic sensing"
-(TITLE:"wearable" OR TITLE:"sensor") AND (TITLE:"RF" OR TITLE:"EMF") AND "dosimeter"
+abs:"flexible electronics" OR abs:"wearable sensor" OR abs:"energy harvesting"
+abs:"wearable antenna" OR abs:"body-centric wireless" OR abs:"low-power hardware"
+abs:"RF energy harvester" OR abs:"flexible circuit" OR abs:"power management integrated circuit"
+(TITLE:"wearable" OR TITLE:"dosimeter") AND (TITLE:"electromagnetic field" OR TITLE:"radiation sensor")
