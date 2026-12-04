@@ -1,20 +1,47 @@
 [
     {
-        "title": "Sub- μ W Battery-Less and Oscillator-Less Wi-Fi Backscattering Transmitter Reusing RF Signal for Harvesting, Communications, and Motion Detection",
-        "abstract": "In this paper, a sub-uW power 802.11b backscattering transmitter is presented to enable reuse of the same incident wave for three purposes: RF harvesting, backscattering communications and position/motion sensing. The removal of the battery and any off-chip motion sensor (e.g., MEMS) enables unprecedented level of miniaturization and ubiquity, unrestricted device lifespan, low fabrication and maintenance cost. The uW power wall for WiFi transmitters is broken for the first time via local oscillator elimination, as achieved by extracting its frequency through second-order intermodulation of a twotone incident wave. The two-tone scheme also enables a cumulative harvesting/transmission/sensing sensitivity down to Pmin -19 dBm. Position/motion sensing is enabled by using the harvested voltage as a proxy for the Received Signal Strength (RSS), allowing to sense the chip location with respect to the tone generator(s) shared across tags in indoor neighborhoods.",
-        "doi": "10.1109/JSSC.2024.3492390",
+        "title": "TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing",
+        "abstract": "Egocentric (EGO) data play a critical role in training robot foundation models. High-quality egocentric data for embodied foundation models can be substantially more useful when paired with accurate hand pose and contact information; such information is currently acquired primarily using sensing gloves. However, sensing gloves alter the visual appearance of the hand, degrading the performance of hand trackers designed for bare hands and thereby reducing hand-tracking accuracy. We present TachinPose-VET, an egocentric 3D hand tracking framework that fuses stereo vision with wrist-local electromagnetic sensing (EMF) and full-hand tactile signals from TachinGlove_Pro-E gloves under optical motion capture (MoCap) supervision. We evaluate four modality configurations on a dataset of 161 synchronized MoCap-supervised sessions using a session-disjoint split. Compared with the EgoHand-based stereo visual baseline, the full model reduces Procrustes-aligned mean per-joint position error (PA-MPJPE) by 27.47%, wrist-relative MPJPE (Rel-MPJPE) by 14.04%, and camera-space absolute MPJPE (Abs-MPJPE) by 4.63%. EMF observations account for most of the articulation improvement, while tactile signals provide additional gains when fused with EMF.",
+        "doi": null,
         "pmcid": null,
-        "arxiv_id": "2508.05479",
-        "pdf_url": "https://arxiv.org/pdf/2508.05479",
+        "arxiv_id": "2612.04906",
+        "pdf_url": "https://arxiv.org/pdf/2612.04906.pdf",
         "status": "ready_to_download"
     },
     {
-        "title": "On the comparison of energy sources: feasibility of radio frequency and ambient light harvesting",
-        "abstract": "With growing interest in multi source energy harvesting including integrated microchips we propose a comparison of radio frequency (RF) and solar energy sources in a typical city. Harvesting devices for RF and solar energy will be competing for space of a compact micro or nano device as well as for orientation with respect to the energy source. This is why it is important to investigate importance of every source of energy and make a decision whether it will be worthwhile to include such harvesters. We considered theoretically possible irradiance by RF signal in different situations, typical for the modern urban environment and compared it with ambient solar energy sources available through the night, including moon light.   Our estimations show that solar light energy dominates by far margin practically all the time, even during the night, if there is a full moon in the absence of clouds. At the same time, in the closed compartments or at the new moon RF harvesting can be beneficial as a source of \"free\" energy.",
-        "doi": "10.1016/j.renene.2015.03.065",
+        "title": "Geometric Direction Finding on Dynamic Manifolds: Unambiguous DOA Estimation for Spatially Undersampled UWB Arrays",
+        "abstract": "Traditional Direction of Arrival (DOA) estimation methods struggle to simultaneously address three physical constraints in Ultra-Wideband (UWB) electromagnetic sensing: spatial undersampling, asynchronous array phase, and beam squint. Existing solutions treat these issues in isolation, leading to limited performance in complex scenarios. This paper proposes a novel dynamic manifold perspective, which models UWB signal observations as a continuous manifold curve in a high-dimensional space driven by temporal evolution and array topology. We theoretically demonstrate that the DOA can be uniquely determined solely by the geometric shape of the manifold, rather than the absolute arrival phase. Based on this perspective, we construct a geometric parameter system comprising extrinsic and intrinsic parameters, along with a corresponding DOA estimation framework. Extrinsic vector parameters serve as a dynamic extension of traditional array processing, effectively expanding the degrees of freedom to suppress grating lobes. Intrinsic scalar invariants provide a new geometric perspective independent of traditional phase models, offering intrinsic robustness against array channel phase errors. Simulation results show that the derived analytical expressions for geometric parameters are highly consistent with numerical truths. The proposed framework not only completely eliminates spatial ambiguity in sparse arrays but also achieves high-precision direction finding under conditions with calibration-free phase errors.",
+        "doi": null,
         "pmcid": null,
-        "arxiv_id": "1510.08327",
-        "pdf_url": "https://arxiv.org/pdf/1510.08327",
+        "arxiv_id": "2603.23267",
+        "pdf_url": "https://arxiv.org/pdf/2603.23267.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "Observability Engineering: From Measurement to Information Generation in Active Sensing Systems",
+        "abstract": "This article develops a four stage observability engineering framework for interaction driven sensing. The framework integrates physical modeling, information geometry, symmetry reduction, cross system correspondence, and observable world models into a unified engineering perspective, where sensing actions induce information structures that govern local distinguishability, while physical symmetries define equivalence classes of states that remain fundamentally indistinguishable. The proposed framework explains several common phenomena in modern sensing systems. Physically different architectures can exhibit comparable sensing capability when they induce similar quotient space information structures, whereas insufficient action diversity can lead to blind directions, ill conditioned estimation, and false identifiability. The framework also provides a quotient space language for comparing heterogeneous sensing architectures beyond hardware level descriptors, while clarifying how different forms of sensing diversity contribute to distinguishability. The framework is developed primarily through high frequency electromagnetic sensing, where geometric optics approximations provide an analytically interpretable physical realization. The broader observability engineering perspective, however, does not depend on geometric optics itself; it requires an action indexed observation family and a task relevant distinguishability measure. From this viewpoint, observability is not a passive property of sensor measurements alone, but an engineered outcome of action physics coupling under physical and symmetry constraints.",
+        "doi": null,
+        "pmcid": null,
+        "arxiv_id": "2602.13554",
+        "pdf_url": "https://arxiv.org/pdf/2602.13554.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "Physical Computing at the Data Processing Inequality Limit",
+        "abstract": "Wave-physics-based intelligent sensing has driven multidisciplinary applications from smart industries to decision-making systems. Traditional sensing paradigms transform physical waveforms into human-understandable intermediate representations through preprocessing. Such transformations inherently cause information loss owing to data processing inequality (DPI). Here, we established a theoretical framework for physical computing at the DPI upper limit. Physical computing avoids information loss during preprocessing by directly extracting information from physical waveforms, achieving the theoretical maximum of accessible information as determined by the DPI. Furthermore, physical computing comprehensively utilizes multiple dimensions of physical waveforms, thereby enhancing the upper limit of information capture capability. Electromagnetic sensing experiments have demonstrated that physical computing can achieve 100% sensing accuracy, substantially outperforming traditional sensing paradigms. The proposed theoretical framework of physical computing offers a promising path towards enhancing the information-capture capability of next-generation intelligent sensing systems.",
+        "doi": null,
+        "pmcid": null,
+        "arxiv_id": "2512.17233",
+        "pdf_url": "https://arxiv.org/pdf/2512.17233.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "Nitrogen-Vacancy Emission from Nanodiamond: Size, Depth, and Surroundings",
+        "abstract": "The negatively charged nitrogen-vacancy (NV) center in diamond is a leading solid-state quantum emitter, offering spin-photon interfaces over a wide temperature range with applications from electromagnetic sensing to bioimaging. While NV centers in bulk diamond are well understood, embedding them in nanodiamond (ND) introduces complexities from size, NV location, and NV polarizations. NVs in ND show altered fluorescence properties including longer lifetimes, lower quantum efficiency, and higher sensitivity to dielectric surroundings, which arise from radiative suppression, surface-induced non-radiative decay, and escape inefficiency at the diamond-background interface. Prior models typically addressed isolated aspects, such as dielectric contrast or surface quenching, without integrating full quantum-optical NV behavior with classical electrodynamics. We present a hybrid framework coupling rigorous electromagnetic simulations with a quantum-optical NV model including phonon sideband dynamics. NV emission is found to depend strongly on ND size, NV position, and surrounding refractive index. Our results explain observations such as shallow NVs in water-coated ND appearing brighter than deeper ones in air. This integrated model provides a unified framework for realistic NV in ND emission scenarios and informs the design of efficient NV-based sensors and quantum devices, advancing understanding of quantum emitter photophysics in nanoscale crystals.",
+        "doi": "10.1002/andp.202500367",
+        "pmcid": null,
+        "arxiv_id": "2508.08565",
+        "pdf_url": "https://arxiv.org/pdf/2508.08565",
         "status": "ready_to_download"
     }
 ]

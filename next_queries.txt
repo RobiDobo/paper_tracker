@@ -1,4 +1,4 @@
-abs:"broadband antenna" OR abs:"Vivaldi antenna" OR abs:"miniature sensor array" OR abs:"flexible antenna"
-abs:"E-field probe" OR abs:"near-field measurement" OR abs:"calibrated sensor" OR abs:"electromagnetic dosimetry"
-abs:"RF harvesting" OR abs:"rectenna array" OR abs:"wearable antenna" OR abs:"low-power RF sensing"
-"personal dosimeter" AND ("antenna" OR "sensor") AND "wearable"
+abs:"wideband antenna" OR abs:"Vivaldi antenna" OR abs:"conformal antenna array"
+abs:"near-field probe" OR abs:"E-field sensor" OR abs:"RF dosimeter"
+abs:"metasurface antenna" OR abs:"flexible rectenna" OR abs:"electromagnetic sensing"
+(TITLE:"wearable" OR TITLE:"sensor") AND (TITLE:"RF" OR TITLE:"EMF") AND "dosimeter"
