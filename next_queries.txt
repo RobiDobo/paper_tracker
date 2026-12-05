@@ -1,4 +1,4 @@
-abs:"flexible electronics" OR abs:"wearable sensor" OR abs:"energy harvesting"
-abs:"wearable antenna" OR abs:"body-centric wireless" OR abs:"low-power hardware"
-abs:"RF energy harvester" OR abs:"flexible circuit" OR abs:"power management integrated circuit"
-(TITLE:"wearable" OR TITLE:"dosimeter") AND (TITLE:"electromagnetic field" OR TITLE:"radiation sensor")
+abs:"wearable" AND (abs:"dosimeter" OR abs:"RF sensing" OR abs:"EMF monitoring") AND abs:"low-power"
+abs:"flexible" AND (abs:"antenna" OR abs:"circuit" OR abs:"rectenna") AND abs:"energy harvesting"
+abs:"embedded" AND (abs:"signal processing" OR abs:"peak detector") AND abs:"RF" AND abs:"low-power"
+(wearable OR flexible) AND (dosimeter OR "EMF sensor") AND (hardware OR "low-power" OR "energy harvesting")
