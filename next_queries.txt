@@ -1,4 +1,4 @@
-abs:"wearable" AND (abs:"dosimeter" OR abs:"RF sensing" OR abs:"EMF monitoring") AND abs:"low-power"
-abs:"flexible" AND (abs:"antenna" OR abs:"circuit" OR abs:"rectenna") AND abs:"energy harvesting"
-abs:"embedded" AND (abs:"signal processing" OR abs:"peak detector") AND abs:"RF" AND abs:"low-power"
-(wearable OR flexible) AND (dosimeter OR "EMF sensor") AND (hardware OR "low-power" OR "energy harvesting")
+abs:"spectrum sensing" OR abs:"compressive sampling" OR abs:"frequency-selective" OR abs:"power spectral density estimation"
+abs:"low-power DSP" OR abs:"embedded signal processing" OR abs:"real-time feature extraction" OR abs:"peak detection algorithm"
+abs:"software defined radio" OR abs:"sub-nyquist sampling" OR abs:"signal reconstruction" OR abs:"quantization error analysis"
+"wearable" AND "dosimeter" AND "hardware" AND "signal processing"
