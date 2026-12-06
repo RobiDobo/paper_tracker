@@ -1,4 +1,4 @@
-abs:"log-periodic antenna" OR abs:"Vivaldi antenna" OR abs:"isotropic sensor" OR abs:"electric field probe"
-abs:"peak detector" OR abs:"logarithmic detector" OR abs:"RMS power detector" OR abs:"envelope detector"
-abs:"spectrum sensing" OR abs:"compressive sensing" OR abs:"sub-Nyquist sampling" OR abs:"direction of arrival estimation"
-PUB_TYPE:"Journal Article" AND (ABSTRACT:"personal dosimeter" OR ABSTRACT:"EMF exposure" OR ABSTRACT:"wearable sensor" OR ABSTRACT:"radiation monitoring")
+abs:"compressive sensing" OR abs:"sub-Nyquist sampling" OR abs:"sparse recovery"
+abs:"spectrum sensing" OR abs:"wideband signal acquisition" OR abs:"channelized receiver"
+abs:"embedded signal processing" OR abs:"FPGA" OR abs:"real-time spectrum analysis"
+(("wearable" OR "personal") AND ("dosimeter" OR "exposimeter") AND ("RF" OR "EMF")) AND ("hardware" OR "sensor")
