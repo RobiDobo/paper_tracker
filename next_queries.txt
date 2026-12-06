@@ -1,4 +1,4 @@
-abs:"spectrum sensing" OR abs:"compressive sampling" OR abs:"frequency-selective" OR abs:"power spectral density estimation"
-abs:"low-power DSP" OR abs:"embedded signal processing" OR abs:"real-time feature extraction" OR abs:"peak detection algorithm"
-abs:"software defined radio" OR abs:"sub-nyquist sampling" OR abs:"signal reconstruction" OR abs:"quantization error analysis"
-"wearable" AND "dosimeter" AND "hardware" AND "signal processing"
+abs:"log-periodic antenna" OR abs:"Vivaldi antenna" OR abs:"isotropic sensor" OR abs:"electric field probe"
+abs:"peak detector" OR abs:"logarithmic detector" OR abs:"RMS power detector" OR abs:"envelope detector"
+abs:"spectrum sensing" OR abs:"compressive sensing" OR abs:"sub-Nyquist sampling" OR abs:"direction of arrival estimation"
+PUB_TYPE:"Journal Article" AND (ABSTRACT:"personal dosimeter" OR ABSTRACT:"EMF exposure" OR ABSTRACT:"wearable sensor" OR ABSTRACT:"radiation monitoring")

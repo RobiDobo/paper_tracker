@@ -1,1 +1,47 @@
-[]
+[
+    {
+        "title": "A Broadband Multipole Method for Accelerated Mutual Coupling Analysis of Large Irregular Arrays Including Rotated Antennas",
+        "abstract": "We present a numerical method for the analysis of mutual coupling effects in large, dense and irregular arrays with identical antennas. Building on the Method of Moments (MoM), our technique employs a Macro Basis Function (MBF) approach for rapid direct inversion of the MoM impedance matrix. To expedite the reduced matrix filling, we propose an extension of the Steepest-Descent Multipole expansion which remains numerically stable and efficient across a wide bandwidth. This broadband multipole-based approach is well suited to quasi-planar problems and requires only the pre-computation of each MBF's complex patterns, resulting in low antenna-dependent pre-processing costs. The method also supports arrays with arbitrarily rotated antennas at low additional cost. A simulation of all embedded element patterns of irregular arrays of 256 complex log-periodic antennas completes in just 10 minutes per frequency point on a current laptop, with an additional minute per new layout.",
+        "doi": null,
+        "pmcid": null,
+        "arxiv_id": "2409.00153",
+        "pdf_url": "https://arxiv.org/pdf/2409.00153.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "Linear and Nonlinear Ultra-Short Pulse Looped Antennas: Radiation and Parametric Oscillations",
+        "abstract": "Modern optical systems send and receive ultra-short temporal pulses (USP). While ultra-broad band antennas do exist in the microwave region (e.g., log-periodic antennas), their short temporal response is typically limited by the antenna's large dispersion, hence, resulting in a substantial pulse broadening. The issue becomes more severe when one considers both the transmitted and received pulses. Through simulations and experiments one can show that properly designed loop antennas, either thick loops or 3-loop antennas, exhibit USP attributes, 280 ps upon transmission and 380 ps upon reception (or, an overall equivalent coherent channel exceeding 2.5 GHz). Finally, most parametric amplifiers are narrow band and one may ask if a broadband amplification is possible. A loop inside a loop system, coupled by a nonlinear impedance element exhibits a line narrowing and signal amplification with large bandwidth, which is inversely scalable with the loops' diameter. In all, these elements could be advantageous for applications such as ultra-wide bandwidth communication and non-linear quantum information systems.",
+        "doi": null,
+        "pmcid": null,
+        "arxiv_id": "2406.18600",
+        "pdf_url": "https://arxiv.org/pdf/2406.18600.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "Observation of Solar Radio Bursts Using E-CallistoSystem",
+        "abstract": "A CALLISTO system was set up at the Arthur C Clarke Institute and connected to the e-CALLISTO global network which observes the solar radio bursts in 24 hours. CALLISTO is the foremost observation facility to investigate celestial objects in radio region in Sri Lanka. The system consists of the CALLISTO spectrometer and controlling software,logarithmic periodic antenna and pre-amplifier. CALLISTO spectrometer is able to detect solar radio bursts in the frequency range of 45 MHz to 870 MHz with a channel resolution of 62.5 kHz.The log-periodic antenna was designed for 7 dBi gain and achieved the voltage standing wave ratio, less than 1.5 which is acquired by the overall impedance of the antenna, 49.3 ohms. The linear polarized antenna is pointing to zenith and the dipoles directed to north-south direction. The system detects solar radio emissions originated by solar flares and corona mass ejections. The radio bursts occurs as emission stripes in the radio spectra and classify from type I to V mainly on drift rate and band width. The system observed a type III solar radio burst on 5th July 2013 and a type II burst on 25th October 2013 which was originated by X1.7 solar flare. The type II bursts characterize with narrow bandwidth and drift slowly from higher to lower frequencies while the main features of type III bursts are high drift rate and broad bandwidth.",
+        "doi": null,
+        "pmcid": null,
+        "arxiv_id": "2308.01581",
+        "pdf_url": "https://arxiv.org/pdf/2308.01581.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "Spectral performance of SKA Log-periodic Antennas I: Mitigating spectral artefacts in SKA1-LOW 21-cm cosmology experiments",
+        "abstract": "This paper is the first in a series of papers describing the impact of antenna instrumental artefacts on the 21-cm cosmology experiments to be carried out by the low frequency instrument (SKA1-LOW) of the Square Kilometre Array telescope (SKA), i.e., the Cosmic Dawn (CD) and the Epoch of Reionization (EoR). The smoothness of the passband response of the current log-periodic antenna being developed for the SKA1-LOW is analyzed using numerical electromagnetic simulations. The amplitude variations over the frequency range are characterized using low-order polynomials defined locally, in order to study the impact of the passband smoothness in the instrument calibration and CD/EoR Science. A solution is offered to correct a fast ripple found at 60~MHz during a test campaign at the SKA site at the Murchison Radio-astronomy Observatory, Western Australia in September 2015 with a minor impact on the telescope's performance and design. A comparison with the Hydrogen Epoch of Reionization Array antenna is also shown demonstrating the potential use of the SKA1-LOW antenna for the Delay Spectrum technique to detect the EoR.",
+        "doi": "10.1093/mnras/stx904",
+        "pmcid": null,
+        "arxiv_id": "1702.05126",
+        "pdf_url": "https://academic.oup.com/mnras/article-pdf/469/3/2662/17628405/stx904.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "Fast and Accurate Simulation Technique for Large Irregular Arrays",
+        "abstract": "A fast full-wave simulation technique is presented for the analysis of large irregular planar arrays of identical 3-D metallic antennas. The solution method relies on the Macro Basis Functions (MBF) approach and an interpolatory technique to compute the interactions between MBFs. The Harmonic-polynomial (HARP) model is established for the near-field interactions in a modified system of coordinates. For extremely large arrays made of complex antennas, two approaches assuming a limited radius of influence for mutual coupling are considered: one is based on a sparse-matrix LU decomposition and the other one on a tessellation of the array in the form of overlapping sub-arrays. The computation of all embedded element patterns is sped up with the help of the non-uniform FFT algorithm. Extensive validations are shown for arrays of log-periodic antennas envisaged for the low-frequency SKA (Square Kilometer Array) radio-telescope. The analysis of SKA stations with such a large number of elements has not been treated yet in the literature. Validations include comparison with results obtained with commercial software and with experiments. The proposed method is particularly well suited to array synthesis, in which several orders of magnitude can be saved in terms of computation time.",
+        "doi": "10.1109/TAP.2018.2806222",
+        "pmcid": null,
+        "arxiv_id": "1702.03781",
+        "pdf_url": "https://arxiv.org/pdf/1702.03781",
+        "status": "ready_to_download"
+    }
+]
