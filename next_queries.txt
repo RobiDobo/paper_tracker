@@ -1,4 +1,4 @@
-abs:"broadband antenna" OR abs:"electrically small antenna" OR abs:"isotropic antenna"
-abs:"patch antenna" OR abs:"Vivaldi antenna" OR abs:"monopole antenna"
-abs:"antenna array" OR abs:"sensor array" OR abs:"loop antenna"
-TITLE_ABS_KEY:("wearable antenna" OR "dosimeter" OR "electromagnetic field sensor") AND (TITLE_ABS_KEY:("hardware" OR "prototype" OR "sensor") AND NOT TITLE_ABS_KEY:("psychology" OR "anxiety" OR "risk perception"))
+abs:"electromagnetic dosimeter" OR abs:"RF exposure monitoring" OR abs:"real-time spectrum analysis"
+abs:"peak detection algorithm" OR abs:"RMS power measurement" OR abs:"logarithmic detector"
+abs:"embedded signal processing" OR abs:"digital filtering" OR abs:"computational RF sensing"
+"wearable" AND "dosimetry" AND "hardware" AND "signal processing"

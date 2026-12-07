@@ -1,56 +1,137 @@
 [
     {
-        "title": "Measurement of All-sky Neutral hydrogen Absorption Spectrum (MANAS)",
-        "abstract": "MANAS is a single antenna, ground-based platform built to measure the sky averaged ('global') redshifted 21-cm signal from Cosmic Dawn. The cosmological signal is expected as a ~ 100-200 mK absorption trough against a foreground of 3-4 orders of magnitude brighter. The current crop of 21-cm experiments are limited by systematics namely the sky, ionosphere, beam, and signal path effects.   MANAS combines an achromatic monopole antenna, an absolutely-calibrated receiver, and in-situ beam mapping with the OVRO-LWA, and develops an end-to-end error budget that quantifies each systematic.",
+        "title": "Confidence Intervals for the Savitzky-Golay Filter with an Application to the Keeling Data for Atmospheric CO2",
+        "abstract": "The Savitzky-Golay FIR digital filter is based on a least-squares polynomial fit to a sample of equally spaced data. The polynomial fit gives the filter the ability to preserve moments of features in the data like peak width. However the S-G filter is not generally regarded as having a sound statistical basis. This puts the filter in the category of smoothing filters where the degree of smoothing depends on the somewhat arbitrary choice of the filter parameters. This arbitrariness makes the variance of the residuals between the filter input and output an unreliable estimate of the variance of the noise in the filter input. And without a reliable estimate of the input noise variance there is no basis for determining statistically meaningful confidence intervals on the filter output.   This paper proposes a method of using the S-G filter to determine a reliable estimate of the variance of the noise in the data. This estimate is then used as the basis for selecting appropriate filter parameters and determining statistically meaningful confidence intervals on the filter output. To illustrate the proposed method an analysis of the Keeling measurements of atmospheric CO2 concentration is presented.",
         "doi": null,
         "pmcid": null,
-        "arxiv_id": "2607.23329",
-        "pdf_url": "https://arxiv.org/pdf/2607.23329.pdf",
+        "arxiv_id": "2412.15458",
+        "pdf_url": "https://arxiv.org/pdf/2412.15458.pdf",
         "status": "ready_to_download"
     },
     {
-        "title": "The Radio-wave Observations at the Lunar Surface of the photoElectron Sheath (ROLSES) instrument onboard the Intuitive Machines-1 Mission to the Moon",
-        "abstract": "The Radio wave Observations at the Lunar Surface of the photoElectron Sheath (ROLSES) instrument is a radio telescope system designed to characterize the radio and plasma wave environment of the nearside lunar surface at frequencies between 2 kHz and 30 MHz. The ROLSES sensor consists of a set of four 2.5 meter radio monopole antennas onboard the Intuitive Machines (IM 1) lander, Odysseus. The antennas were stowed during launch and deployed after landing on the lunar surface using a frangibolt mechanism. The frequency range is well suited to observing radio waves at frequencies below 15 MHz that cannot be observed from Earth due to the ionospheric cutoff. Radio waves from the Sun, the Milky Way galaxy, Jupiter, Earth's auroral region, and ground-based radio transmitters were expected to be present on the lunar surface. Radio data from each of the 4 antennas, after passing through an isolating pre-amp and signal conditioning analog electronics, were digitized to 14 bits at 120 mega samples per second and then digitally processed by a Field Programmable Gate Array (FPGA) that performs onboard spectral analysis via a Fast Fourier Transform (FFT). Time averaged spectral values are then stored and returned. Also telemetered to Earth are raw waveforms (unprocessed time sequence data) that are useful in studying dust impact on ROLSES antennas. ROLSES data are sent to the lander and subsequently downlinked for further processing. ROLSES is part of NASA's Commercial Lunar Payload Services (CLPS) program. Odysseus landed close to the south pole at Malapert A (80 S). This paper describes the design and operations of the ROLSES instrument and presents initial observations made during transit and surface operations despite the tilted landing of Odysseus. We also describe next version of this instrument (ROLSES 2) currently under development.",
-        "doi": null,
+        "title": "A Novel Design Method for Digital FIR/IIR Filters Based on the Shuffle Frog-Leaping Algorithm",
+        "abstract": "The design of both FIR and IIR digital filters is a multi-variable optimization problem, where traditional algorithms fail to obtain optimal solutions. A modified Shuffled Frog Leaping Algorithm (SFLA) is here proposed for the design of FIR and IIR discrete-time filters as close as possible to the desired filter frequency response. This algorithm can be considered a type of memetic algorithm. In this paper, simulations prove the obtained filters outperform those designed using the traditional bilinear Z transform (BZT) method with elliptic approximation. Besides, results are close to, and even slightly better, than those reported in recent bio-inspired approaches using algorithms such as particle swarm optimization (PSO), differential evolution (DE) and regularized global optimization (RGA).",
+        "doi": "10.23919/EUSIPCO.2019.8903129",
         "pmcid": null,
-        "arxiv_id": "2603.22600",
-        "pdf_url": "https://arxiv.org/pdf/2603.22600.pdf",
+        "arxiv_id": "2411.19074",
+        "pdf_url": "https://arxiv.org/pdf/2411.19074.pdf",
         "status": "ready_to_download"
     },
     {
-        "title": "A Curved Monopole Antenna for HF Radar with Enhanced Gain and Bandwidth",
-        "abstract": "This paper presents the design and simulation of a new curved monopole antenna optimized for skywave HF radar applications, with a systematic investigation of the effects of curvature and fixed-section length on antenna performance. The proposed design achieves improved impedance matching, broader bandwidth, and enhanced realized gain compared to a conventional quarter-wavelength monopole at 15 MHz. Parametric analysis shows that fully bending the monopole degrades performance, whereas introducing a straight section and carefully optimizing the curvature enables a 18.5% gain increase and a 400 kHz bandwidth expansion. The single-element design is further extended to a 12-element linear array with 0.45λ spacing (where λ is the wavelength), demonstrating stable embedded-element behavior and improved low-to- moderate elevation gain for skywave over-the-horizon radar operation. At θ = 30°, the proposed array achieves 14.04 dBi compared to 13.11 dBi for the reference array, corresponding to 24% gain enhancement, which is significant in high-power HF radar systems. These results confirm that the proposed curved monopole antenna provides a compact, broadband, and scalable solution for next-generation HF radar arrays.",
+        "title": "Software Implementation of Digital Filtering via Tustin's Bilinear Transform",
+        "abstract": "The purpose of this work is to provide some notes on a software implementation for digital filtering via Tustins Bilinear Transform. The first section discusses how to solve for the input and output coefficients by hand using a generalized approach called Horners method. The second section presents some results of this generalized digital filtering approach using the IHMC Open Robotics Software stack and Simulation Construction Set 2. This generalized approach can solve for the digital coefficients for any causal transfer function.",
         "doi": null,
         "pmcid": null,
-        "arxiv_id": "2603.07818",
-        "pdf_url": "https://arxiv.org/pdf/2603.07818.pdf",
+        "arxiv_id": "2401.03071",
+        "pdf_url": "https://arxiv.org/pdf/2401.03071.pdf",
         "status": "ready_to_download"
     },
     {
-        "title": "A Bi-Stage Framework for Automatic Development of Pixel-Based Planar Antenna Structures",
-        "abstract": "Development of modern antennas is a cognitive process that intertwines experience-driven determination of topology and tuning of its parameters to fulfill the performance specifications. Alternatively, the task can be formulated as an optimization problem so as to reduce reliance of geometry selection on engineering insight. In this work, a bi-stage framework for automatic generation of antennas is considered. The method determines free-form topology through optimization of interconnections between components (so-called pixels) that constitute the radiator. Here, the process involves global optimization of connections between pixels followed by fine-tuning of the resulting topology using a surrogate-assisted local-search algorithm to fulfill the design re-quirements. The approach has been demonstrated based on two case studies concerning development of broadband and dual-band monopole antennas.",
-        "doi": "10.1007/978-3-031-97635-3_15",
+        "title": "Digital Prototype Filter Alternatives for Processing Frequency-Stacked Mobile Subbands Deploying a Single ADC for Beamforming Satellites",
+        "abstract": "This article presents a two-stage approach for the processing of frequency-stacked mobile subbands. The frequency stacking is performed in the analog domain to enable the use of a wideband analog-to-digital converter (ADC), instead of employing multiple narrowband ADCs, to support multiple antenna elements for digital satellite beamforming. This analog front end provides a common broadband digital interface to the on-board processor and can be configured to support multiple satellite missions, reducing the cost of commissioning a digital processor for individual satellite missions. This article proposes a framework on the specification of digital prototype filter for the analysis of frequency-stacked mobile subbands. The computational complexity of the analysis operation, with two digital filter alternatives, are evaluated. A series of results, taken from our European Space Agency sponsored project, are presented here to demonstrate the applicability of the proposed two stage approach, reporting on the savings in power consumption when an Nth-band all-pass-based recursive filter having an infinite impulse response is used as the digital prototype filter.",
+        "doi": "10.1109/TAES.2023.3275555",
         "pmcid": null,
-        "arxiv_id": "2603.03810",
-        "pdf_url": "https://arxiv.org/pdf/2603.03810",
+        "arxiv_id": "2401.02927",
+        "pdf_url": "https://arxiv.org/pdf/2401.02927",
         "status": "ready_to_download"
     },
     {
-        "title": "Keystroke Detection by Exploiting Unintended RF Emission from Repaired USB Keyboards",
-        "abstract": "Electronic devices and cables inadvertently emit RF emissions as a byproduct of signal processing and/or transmission. Labeled as electromagnetic emanations, they form an EM side-channel for data leakage. Previously, it was believed that such leakage could be contained within a facility since they are weak signals with a short transmission range. However, in the preliminary version of this work [1], we found that the traditional cable repairing process forms a tiny monopole antenna that helps emanations transmit over a long range. Experimentation with three types of cables revealed that emanations from repaired cables remain detectable even at >4 m and can penetrate a 14 cm thick concrete wall. In this extended version, we show that such emanation can be exploited at a long distance for information extraction by detecting keystrokes typed on a repaired USB keyboard. By collecting data for 70 different keystrokes at different distances from the target in 3 diverse environments (open space, a corridor outside an office room, and outside a building) and developing an efficient detection algorithm, ~100% keystroke detection accuracy has been achieved up to 12 m distance, which is the highest reported accuracy at such a long range for USB keyboards in the literature. The effect of two experimental factors, interference and human-body coupling, has been investigated thoroughly. Along with exploring the vulnerability, multi-layer external metal shielding during the repairing process as a possible remedy has been explored. This work exposes a new attack surface caused by hardware modification, its exploitation, and potential countermeasures.",
+        "title": "A Resource-efficient FIR Filter Design Based on an RAG Improved Algorithm",
+        "abstract": "In modern digital filter chip design, efficient resource utilization is a hot topic. Due to the linear phase characteristics of FIR filters, a pulsed fully parallel structure can be applied to address the problem. To further reduce hardware resource consumption, especially related to multiplication functions, an improved RAG algorithm has been proposed. Filters with different orders and for different algorithms have been compared, and the experimental results show that the improved RAG algorithm excels in terms of logic resource utilization, resource allocation, running speed, and power consumption under various application scenarios. The proposed algorithm introduces a better circuit structure for FIR filters, fully leveraging resource allocation strategies to reduce logic resource consumption. The proposed circuit is faster and more stable, making it suitable for a variety of complex application scenarios.",
         "doi": null,
         "pmcid": null,
-        "arxiv_id": "2509.00043",
-        "pdf_url": "https://arxiv.org/pdf/2509.00043.pdf",
+        "arxiv_id": "2310.00912",
+        "pdf_url": "https://arxiv.org/pdf/2310.00912.pdf",
         "status": "ready_to_download"
     },
     {
-        "title": "Linear map-making with LuSEE-Night",
-        "abstract": "LuSEE-Night is a pathfinder radio telescope on the lunar far side employing four 3-m monopole antennas arranged as two horizontal cross pseudo-dipoles on a rotational stage and sensitive to the radio sky in the 1-50 MHz frequency band. LuSEE-Night measures the corresponding 16 correlation products as a function of frequency. While each antenna combination measures radiation coming from a large area of the sky, their aggregate information as a function of phase in the lunar cycle and rotational stage position can be deconvolved into a low-resolution map of the sky. We study this deconvolution using linear map-making based on the Wiener filter algorithm. We illustrate how systematic effects can be effectively marginalised over as contributions to the noise covariance and demonstrate this technique on beam knowledge uncertainty and gain fluctuations. With reasonable assumptions about instrument performance, we show that LuSEE-Night should be able to map the sub-50 MHz sky at a ~5-degree resolution.",
+        "title": "Digital Filters for Instantaneous Frequency Estimation",
+        "abstract": "This technical note is on digital filters for the high-fidelity estimation of a sinusoidal signal's frequency in the presence of additive noise. The complex noise is assumed to be white (i.e. uncorrelated) however it need not be Gaussian. The complex signal is assumed to be of (approximately) constant magnitude and (approximately) polynomial phase such as the chirps emitted by bats, whale songs, pulse-compression radars, and frequency-modulated (FM) radios, over sufficiently short timescales. Such digital signals may be found at the end of a sequence of analogue heterodyning (i.e. mixing and low-pass filtering), down to a bandwidth that is matched to an analogue-to-digital converter (ADC), followed by digital heterodyning and sample rate reduction (optional) to match the clock frequency of the processor. The spacing of the discrete frequency bins (in cycles per sample) produced by the Fast Fourier Transform (FFT) is equal to the reciprocal of the window length (in samples). However, a long FFT (for fine frequency resolution) has a high complexity and a long latency, which may be prohibitive in embedded closed-loop systems, and unnecessary when the channel only contains a single sinusoid. In such cases, and for signals of constant frequency, the conventional approach involves the (weighted) average of instantaneous phase differences. General, naive, optimal, and pragmatic (recursive), filtering solutions are discussed and analysed here using Monte-Carlo (MC) simulations.",
         "doi": null,
         "pmcid": null,
-        "arxiv_id": "2508.16773",
-        "pdf_url": "https://arxiv.org/pdf/2508.16773.pdf",
+        "arxiv_id": "2307.00452",
+        "pdf_url": "https://arxiv.org/pdf/2307.00452.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "Fault Tolerant FPGA Implementation on Redundancy Techniques and ECG Denoising",
+        "abstract": "As more the communications and signal process we use in the today life the more we intend to develop more reliable devices which gives fewer errors due to transient fault, So we use a technique called 5-modular redundancy to generate fewer errors. 5-Modular redundancy is an approach to increasing the reliability of hardware systems constructed from component devices that are subject to failure. In digital signal processing and many other important daily life subjects FIR digital filters are used and they alike performing multiplications, complex computations and selecting desired frequency for different applications. FIR filters comprise of multipliers, adders, delay units. FIR filters has been chosen because it offers more steadiness and simple execution because of its limited length and no feedback within the circuit. Fir filter is most important for the signal processing and also used in daily life basis. The noise reduction can be performed by denoising of the signals of all the implementations .The proposed FPGA methods use Xilinx Vivado EDA.",
+        "doi": null,
+        "pmcid": null,
+        "arxiv_id": "2304.08165",
+        "pdf_url": "https://arxiv.org/pdf/2304.08165.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "Lecture notes on the design of low-pass digital filters with wireless-communication applications",
+        "abstract": "The low-pass filter is a fundamental building block from which digital signal-processing systems (e.g. radio and radar) are built. Signals in the electromagnetic spectrum extend over all timescales/frequencies and are used to transmit and receive very long or very short pulses of very narrow or very wide bandwidth. Time/Frequency agility is the key for optimal spectrum utilization (i.e. to suppress interference and enhance propagation) and low-pass filtering is the low-level digital mechanism for manoeuvre in this domain. By increasing and decreasing the bandwidth of a low-pass filter, thus decreasing and increasing its pulse duration, the engineer may shift energy concentration between frequency and time. Simple processes for engineering such components are described and explained below. These lecture notes are part of a short course that is intended to help recent engineering graduates design low-pass digital filters for this purpose, who have had some exposure to the topic during their studies, and who are now interested in the sending and receiving signals over the electromagnetic spectrum, in wireless communication (i.e. radio) and remote sensing (e.g. radar) applications, for instance. The best way to understand the material is to interact with the spectrum using receivers and or transmitters and software-defined radio development-kits provide a convenient platform for experimentation. Fortunately, wireless communication in the radio-frequency spectrum is an ideal application for the illustration of waveform agility in the electromagnetic spectrum. In Parts I and II, the theoretical foundations of digital low-pass filters are presented, i.e. signals-and-systems theory, then in Part III they are applied to the problem of radio communication and used to concentrate energy in time or frequency.",
+        "doi": null,
+        "pmcid": null,
+        "arxiv_id": "2211.07123",
+        "pdf_url": "https://arxiv.org/pdf/2211.07123.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "Calibrating Control-Bounded ADCs",
+        "abstract": "The paper considers the calibration of control-bounded analog-to-digital converters. It is demonstrated that variations of the analog frontend can be addressed by calibrating the digital estimation filter. In simulations (both behavioral and transistor level) of a leapfrog analog frontend, the proposed calibration method restores essentially the nominal performance. Moreover, with digital-filter calibration in mind, the paper reformulates the design problem of control-bounded converters and thereby clarifies the role of sampling, desired filter shape, and nominal conversion error.",
+        "doi": null,
+        "pmcid": null,
+        "arxiv_id": "2211.06741",
+        "pdf_url": "https://arxiv.org/pdf/2211.06741.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "Continuous and Discrete LTI Systems",
+        "abstract": "This chapter reviews the fundamentals of continuous and discrete Linear Time-Invariant (LTI) systems with Single Input-Single Output (SISO). We start from the general notions of signals and systems, the signal representation problem and the related orthogonal bases in discrete and continuous forms. We then move to the key properties of LTI systems and discuss their eigenfunctions, the input-output relations in the time and frequency domains, the conformal mapping linking the continuous and the discrete formulations, and the modeling via differential and difference equations. Finally, we close with two important applications: (linear) models for time series analysis and forecasting and (linear) digital filters for multi-resolution analysis. This chapter contains seven exercises, the solution of which is provided in the book's webpage.",
+        "doi": null,
+        "pmcid": null,
+        "arxiv_id": "2208.11891",
+        "pdf_url": "https://arxiv.org/pdf/2208.11891.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "The leaky integrator that could: Or recursive polynomial regression for online signal analysis",
+        "abstract": "Fitting a local polynomial model to a noisy sequence of uniformly sampled observations or measurements (i.e. regressing) by minimizing the sum of weighted squared errors (i.e. residuals) may be used to design digital filters for a diverse range of signal-analysis problems, such as detection, classification and tracking, in biomedical, financial, and aerospace applications, for instance. Furthermore, the recursive realization of such filters, using a network of so-called leaky integrators, yields simple digital components with a low computational complexity and an infinite impulse response (IIR) that are ideal in embedded online sensing systems with high data rates. Target tracking, pulse-edge detection, peak detection and anomaly/change detection are considered in this tutorial as illustrative examples. Erlang-weighted polynomial regression provides a design framework within which the various design trade-offs of state estimators (e.g. bias errors vs. random errors) and IIR smoothers (e.g. frequency isolation vs. time localization) may be intuitively balanced. Erlang weights are configured using a smoothing parameter which determines the decay rate of the exponential tail; and a shape parameter which may be used to discount more recent data, so that a greater relative emphasis is placed on a past time interval. In Morrison's 1969 treatise on sequential smoothing and prediction, the exponential weight (i.e. the zero shape-parameter case) and the Laguerre polynomials that are orthogonal with respect to this weight, are described in detail; however, more general Erlang weights and the resulting associated Laguerre polynomials are not considered there, nor have they been covered in detail elsewhere since. Thus, one of the purposes of this tutorial is to explain how Erlang weights may be used to shape and improve the response of recursive regression filters.",
+        "doi": null,
+        "pmcid": null,
+        "arxiv_id": "2206.04284",
+        "pdf_url": "https://arxiv.org/pdf/2206.04284.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "An Optimal Weighting Function for the Savitzky-Golay Filter",
+        "abstract": "The Savitzky-Golay FIR digital filter is based on a least-squares polynomial fit to a hypothetical sample of equally spaced data. This gives the filter the ability to preserve moments of features like peaks in the input. Descriptions of the filter typically consider the case where equal weights are implicitly applied to the residuals of the fit. In a largely overlooked paper Turton showed that weighting the residuals with a triangular function significantly improves the frequency response of the filter in the stopband. The Savitzky-Golay filter is commonly referred to as a smoothing filter. This paper uses a particular measure of smoothness to show that a quadratic residual weighting function optimizes the smoothness of the filter output for a given sample size and degree of the fitting polynomial. This weighting function can provide substantially better smoothness than that with a constant weighting function.",
+        "doi": null,
+        "pmcid": null,
+        "arxiv_id": "2111.11667",
+        "pdf_url": "https://arxiv.org/pdf/2111.11667.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "Improving the Chamberlin Digital State Variable Filter",
+        "abstract": "The state variable filter configuration is a classic analogue design which has been employed in many electronic music applications. A digital implementation of this filter was put forward by Chamberlin, which has been deployed in both software and hardware forms. While this has proven to be a straightforward and successful digital filter design, it suffers from some issues, which have already been identified in the literature. From a modified Chamberlin block diagram, we derive the transfer functions describing its three basic responses, highpass, bandpass, and lowpass. An analysis of these leads to the development of an improvement, which attempts to better shape the filter spectrum. From these new transfer functions, a set of filter equations is developed. Finally, the approach is compared to an alternative time-domain based re-organisation of update equations, which is shown to deliver a similar result.",
+        "doi": null,
+        "pmcid": null,
+        "arxiv_id": "2111.05592",
+        "pdf_url": "https://arxiv.org/pdf/2111.05592.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "A low complexity and high modularity design for continuously variable bandwidth digital filters",
+        "abstract": "Digital filters with variable bandwidth can be used for a variety of applications. Arbitrary change in the bandwidth of a digital Finite Impulse Response (FIR) filter can be acquired using sampling rate converters. In this paper, a sampling rate converter is proposed which is generated from Pascal structure, a fractional delay filter having low hardware complexity and high modularity. The proposed sampling rate converter requires lesser number of multipliers for implementation when compared with the sampling rate converters in the literature. A low pass filter having a single bandwidth sandwiched between two sampling rate converters can contribute multiple bandwidths in such a way that each bandwidth is an arbitrary variation of the original bandwidth. A two stage Frequency response masking approach (FRM) is used for the hardware efficient design of the original low pass filter. A low complexity and high modular novel design for a continuously varying bandwidth of a digital FIR filter is proposed in this paper using the proposed sampling rate converter. The modularity of the Pascal structure can be used to control both pass band ripple as well as stop band attenuation of the continuously variable bandwidth FIR filter design. Different communication standards in a Software defined radio (SDR) channelizer is realized using the proposed design of continuously variable bandwidth filter.",
+        "doi": null,
+        "pmcid": null,
+        "arxiv_id": "2109.11771",
+        "pdf_url": "https://arxiv.org/pdf/2109.11771.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "CeMux: Maximizing the Accuracy of Stochastic Mux Adders and an Application to Filter Design",
+        "abstract": "Stochastic computing (SC) is a low-cost computational paradigm that has promising applications in digital filter design, image processing and neural networks. Fundamental to these applications is the weighted addition operation which is most often implemented by a multiplexer (mux) tree. Mux-based adders have very low area but typically require long bit-streams to reach practical accuracy thresholds when the number of summands is large. In this work, we first identify the main contributors to mux adder error. We then demonstrate with analysis and experiment that two new techniques, precise sampling and full correlation, can target and mitigate these error sources. Implementing these techniques in hardware leads to the design of CeMux (Correlation-enhanced Multiplexer), a stochastic mux adder that is significantly more accurate and uses much less area than traditional weighted adders. We compare CeMux to other SC and hybrid designs for an electrocardiogram filtering case study that employs a large digital filter. One major result is that CeMux is shown to be accurate even for large input sizes. CeMux's higher accuracy leads to a latency reduction of 4x to 16x over other designs. Further, CeMux uses about 35% less area than existing designs, and we demonstrate that a small amount of accuracy can be traded for a further 50% reduction in area. Finally, we compare CeMux to a conventional binary design and we show that CeMux can achieve a 50 to 73% area reduction for similar power and latency as the conventional design, but at a slightly higher level of error.",
+        "doi": null,
+        "pmcid": null,
+        "arxiv_id": "2108.12326",
+        "pdf_url": "https://arxiv.org/pdf/2108.12326.pdf",
         "status": "ready_to_download"
     }
 ]
