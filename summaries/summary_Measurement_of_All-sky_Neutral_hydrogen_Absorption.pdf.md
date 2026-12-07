@@ -1,0 +1,10 @@
+# Summary for Measurement_of_All-sky_Neutral_hydrogen_Absorption.pdf
+
+1. **Core Method**  
+   The authors built and validated an end-to-end absolute-calibration pipeline for the OVRO‑LWA using the MANAS single disc‑cone achromatic monopole antenna over a 20 m × 20 m ground screen, feeding an EDGES‑2 receiver. They operated over 30–100 MHz (usable 30–88 MHz, \(z \approx 15\)–46), mapped the beam in situ via holography on bright pulsars, measured antenna \(S_{11}\) with a FieldFox VNA, calibrated the receiver against physical blackbody loads, and used a 491.52 MS/s digital backend with 65 536-point polyphase filtering to produce 32 768 spectral channels at 7.5 kHz resolution. They split the antenna signal to the array backend, incorporated the OVRO‑LWA ionospheric model, and tied the 21‑cm sky maps to an absolute temperature/flux scale.
+
+2. **Main Conclusions**  
+   The calibration achieved absolute flux uncertainties of 2–5% (versus 10–15% for sky maps), with in‑situ \(S_{11}\) agreeing well with FEKO simulations across 30–88 MHz. The work validated the EDGES high‑band receiver, provided new limits on chromatic foreground subtraction, reported a detected central 78 MHz absorption feature, and gave power‑spectrum constraints at redshifts \(\approx 13\)–17. Complementary 45 MHz and 150 MHz measurements confirmed calibration across the band. No explicit numerical neutral-hydrogen “dosimetry” endpoint is given in the excerpt; the dosimetry-relevant result is the absolute temperature/flux calibration and the 21‑cm absorption/power-spectrum constraints needed for such studies.
+
+3. **Limitations / Future Work**  
+   The usable band is limited to about 30–88 MHz rather than the full 30–100 MHz. In‑situ \(S_{11}\) shows high‑frequency ripples attributed to the \(\sim\)350 m cable run. Chromatic foreground subtraction remains a limiting systematic, with the paper presenting “new limits” rather than a final solution. The excerpt states the data are intended to enable neutral-hydrogen dosimetry studies but does not report completed dosimetry results or a fully modeled treatment of all dominant systematics.

@@ -1,4 +1,4 @@
-abs:"compressive sensing" OR abs:"sub-Nyquist sampling" OR abs:"sparse recovery"
-abs:"spectrum sensing" OR abs:"wideband signal acquisition" OR abs:"channelized receiver"
-abs:"embedded signal processing" OR abs:"FPGA" OR abs:"real-time spectrum analysis"
-(("wearable" OR "personal") AND ("dosimeter" OR "exposimeter") AND ("RF" OR "EMF")) AND ("hardware" OR "sensor")
+abs:"broadband antenna" OR abs:"electrically small antenna" OR abs:"isotropic antenna"
+abs:"patch antenna" OR abs:"Vivaldi antenna" OR abs:"monopole antenna"
+abs:"antenna array" OR abs:"sensor array" OR abs:"loop antenna"
+TITLE_ABS_KEY:("wearable antenna" OR "dosimeter" OR "electromagnetic field sensor") AND (TITLE_ABS_KEY:("hardware" OR "prototype" OR "sensor") AND NOT TITLE_ABS_KEY:("psychology" OR "anxiety" OR "risk perception"))
