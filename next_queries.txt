@@ -1,4 +1,4 @@
-abs:"digital down conversion" OR abs:"channelizer architecture" OR abs:"polyphase filter bank"
-abs:"envelope detector" OR abs:"logarithmic amplifier" OR abs:"peak detector"
-abs:"spectrum sensing" OR abs:"sub-Nyquist sampling" OR abs:"compressive sensing"
-PUB_TYPE:"Journal Article" AND (ABS:"wearable dosimeter" OR ABS:"personal exposure meter" OR ABS:"electromagnetic field" AND ABS:"sensor")
+abs:"real-time" OR abs:"recursive filtering" OR abs:"embedded signal processing" OR abs:"peak detection"
+abs:"wavelet" OR abs:"bandpass" OR abs:"time-frequency" OR abs:"spectral estimation"
+abs:"bayesian filtering" OR abs:"state estimation" OR abs:"sensor calibration" OR abs:"deconvolution"
+"wearable" AND "dosimeter" AND "personal exposure" AND "radiofrequency"

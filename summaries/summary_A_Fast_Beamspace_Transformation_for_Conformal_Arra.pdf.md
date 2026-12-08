@@ -1,0 +1,10 @@
+# Summary for A_Fast_Beamspace_Transformation_for_Conformal_Arra.pdf
+
+1. **Core Method**  
+   The authors propose a fast beamspace transformation (FBST) for multi-beamforming with conformal arrays and near-field sources. The conformal-array beamspace matrix is approximated as the element-wise (Hadamard) product of a planar DFT/NUFFT matrix and a low-rank correction matrix \(\mathbf{L}\). The correction is constructed offline via Slepian functions or truncated SVD, with rank \(R \approx f_c T_z\). For near-field sources, they add a low-rank Fresnel correction \(\mathbf{L}_f\), with analytical rank estimates \(R_{f,i}\approx \lceil f_c T_i\rceil\) and total rank \(R_f=R_{f,1}R_{f,2}R_{f,3}\). This reduces complexity to roughly \(O(RM\log N + RB\log B)\), or \(O(QR_fM\log M)\) for multi-beamforming.
+
+2. **Main Conclusions**  
+   The paper reports **no dosimetry results**—no SAR, absorbed dose, exposure limits, compliance testing, or biological effects. Its quantitative conclusions concern beamforming performance and computational cost: low estimated ranks (e.g., \(\lesssim 5\)–\(6\) for conformal surfaces; \(\lesssim 10\) for near-field cases), up to a tenfold speedup over a Type-3 3D-NUFFT baseline, faster-than-direct matrix-vector multiplication for arrays around \(10^3\) elements, and near-ideal beamformed SNR at reduced FLOPs. Simulations use \(f_c=20\) GHz, \(\Omega=5\) GHz, and arrays up to \(M=4096\). The Fresnel low-rank correction avoids SNR saturation caused by far-field spherical-wavefront mismatch.
+
+3. **Limitations / Future Work**  
+   The provided excerpt does **not** identify dosimetry-specific limitations or future work, because the work is not related to non-ionizing radiation dosmetry. Methodologically, the authors note that the approach relies on low-rank corrections whose ranks grow slowly with array size/aperture and source distance; the remaining computational overhead is modest but not zero. No explicit author-stated future-work items are included in the supplied details.
