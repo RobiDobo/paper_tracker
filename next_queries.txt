@@ -1,4 +1,4 @@
-abs:"real-time" OR abs:"recursive filtering" OR abs:"embedded signal processing" OR abs:"peak detection"
-abs:"wavelet" OR abs:"bandpass" OR abs:"time-frequency" OR abs:"spectral estimation"
-abs:"bayesian filtering" OR abs:"state estimation" OR abs:"sensor calibration" OR abs:"deconvolution"
-"wearable" AND "dosimeter" AND "personal exposure" AND "radiofrequency"
+abs:"planar antenna" OR abs:"Vivaldi antenna" OR abs:"conformal antenna" OR abs:"flexible antenna"
+abs:"E-field probe" OR abs:"RF sensor array" OR abs:"near-field measurement" OR abs:"dipole array"
+abs:"RF dosimeter" OR abs:"specific absorption rate" OR abs:"EMF measurement" OR abs:"wearable RF sensor"
+(title:"wearable" OR abstract:"wearable") AND (title:"antenna" OR title:"sensor") AND (title:"dosimeter" OR title:"EMF")
