@@ -1,4 +1,4 @@
-abs:"planar antenna" OR abs:"Vivaldi antenna" OR abs:"conformal antenna" OR abs:"flexible antenna"
-abs:"E-field probe" OR abs:"RF sensor array" OR abs:"near-field measurement" OR abs:"dipole array"
-abs:"RF dosimeter" OR abs:"specific absorption rate" OR abs:"EMF measurement" OR abs:"wearable RF sensor"
-(title:"wearable" OR abstract:"wearable") AND (title:"antenna" OR title:"sensor") AND (title:"dosimeter" OR title:"EMF")
+abs:"antenna" AND (abs:"dosimeter" OR abs:"E-field" OR abs:"SAR")
+abs:"planar antenna" AND (abs:"wearable" OR abs:"broadband" OR abs:"flexible")
+abs:"sensor array" AND (abs:"near-field" OR abs:"electromagnetic exposure" OR abs:"RF measurement")
+"wearable" AND "dosimeter" AND ("radiofrequency" OR "electromagnetic field") AND ("hardware" OR "sensor")
