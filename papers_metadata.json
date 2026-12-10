@@ -1,56 +1,11 @@
 [
     {
-        "title": "Approaching the Practical Conductivity Limits of Aerosol Jet Printed Silver",
-        "abstract": "Previous efforts to directly write conductive metals have been narrowly focused on nanoparticle ink suspensions that require aggressive sintering (>200 °C) and result in low-density, small-grained agglomerates with electrical conductivities <25% of bulk metal. Here, we demonstrate aerosol jet printing of a reactive ink solution and characterize high-density (93%) printed silver traces having near-bulk conductivity and grain sizes greater than the electron mean free path, while only requiring a low-temperature (80 °C) treatment. We have developed a predictive electronic transport model which correlates the microstructure to the measured conductivity and identifies a strategy to approach the practical conductivity limit for printed metals. Our analysis of how grain boundaries and tortuosity contribute to electrical resistivity provides insight into the basic materials science that governs how an ink formulator or process developer might approach improving the conductivity. Transmission line measurements validate that electrical properties are preserved up to 20 GHz, which demonstrates the utility of this technique for printed RF components. This work reveals a new method of producing robust printed electronics that retain the advantages of rapid prototyping and three-dimensional fabrication while achieving the performance necessary for success within the aerospace and communications industries.",
-        "doi": "10.1021/acsami.0c06959",
+        "title": "Angular Spectral Plane-Wave Expansion of Nonstationary Random Fields in Stochastic Mode-Stirred Reverberation Processes",
+        "abstract": "We derive an integral expression for the plane-wave expansion of the time-varying (nonstationary) random field inside a mode-stirred reverberation chamber. It is shown that this expansion is a so-called oscillatory process, whose kernel can be expressed explicitly in closed form. The effect of nonstationarity is a modulation of the spectral field on a time scale that is a function of the cavity relaxation time. It is also shown how the contribution by a nonzero initial value of the field can be incorporated into the expansion. The results are extended to a special class of second-order processes, relevant to the perception of a mode-stirred reverberation field by a device under test with a first-order (relaxation-type) frequency response.",
+        "doi": "10.1103/PhysRevE.81.041133",
         "pmcid": null,
-        "arxiv_id": "2007.06645",
-        "pdf_url": "https://arxiv.org/pdf/2007.06645",
-        "status": "ready_to_download"
-    },
-    {
-        "title": "Water vapor assisted sintering of silver nanoparticle inks for printed electronics",
-        "abstract": "In printed electronics, conductive traces are often produced by printing inks of silver nanoparticles dispersed in solvents. A sintering process is usually needed to make the printed inks conductive by removing the organic dispersants and allowing metal-to-metal contacts among nanoparticles for atomic diffusion and neck formation. It has been challenging to sinter silver nanoparticle inks in a thermal oven at a temperature < 150 C to avoid thermal damage to the plastic substrate while achieving desired conductivity. This work presents a simple yet effective way to sinter a silver nanoparticle ink below 120 C (even at 80 C) by exposing the printed ink to water vapor in the oven. The results consistently show a significant reduction of line resistivity for the samples sintered in a moist oven compared to those sintered in a dry oven. Hence, solvent vapor-assisted sintering of metal nanoparticle inks can become an enabling approach to broaden product range of printed electronics.",
-        "doi": "10.1007/s42452-019-0542-0",
-        "pmcid": null,
-        "arxiv_id": "1906.10646",
-        "pdf_url": "https://link.springer.com/content/pdf/10.1007/s42452-019-0542-0.pdf",
-        "status": "ready_to_download"
-    },
-    {
-        "title": "Interdigitated flexible supercapacitor using activated carbon synthesized from biomass for wearable energy storage",
-        "abstract": "We have developed a flexible, interdigitated supercapacitor with high energy storing capacity for wearable, flexible electronic application. Locally obtained low cost biomass (banana peel) was impregnated with KOH under high temperature under an inert atmosphere to synthesize activated carbon with significant Brunauer Emmett Teller surface area of 62.03m2/g. The supercapacitor was fabricated by screen printing interdigitated current collector of conducting silver ink on a thin flexible PET substrate and subsequent deposition of activated carbon and drop casting of gel electrolyte. Fabricated supercapacitor exhibits high capacitance of 33.18 mF/cm2 at 1mV/s scan rate and 20.12 mF/cm2 at a discharge current of 1mA and high energy density of 5.87 micro Wh/cm2. The developed flexible supercapacitor retains its energy storing capacity (90%) over several cycles of mechanical bending and repetitive electronic cycling tests (5000 cycles). Locally available biomass based activated carbon and low cost screen printing technique can be used for large scale fabrication of supercapacitor. The flexible supercapacitor demonstrates high energy storing capacity and mechanical durability through multiple bending and charging and discharging through LED. Therefore, it can be used for further developing integrated wearable and printed electronic devices.",
-        "doi": null,
-        "pmcid": null,
-        "arxiv_id": "1903.02384",
-        "pdf_url": "https://arxiv.org/pdf/1903.02384.pdf",
-        "status": "ready_to_download"
-    },
-    {
-        "title": "Spontaneous surface reserve formation in wicked membranes bestow extreme stretchability",
-        "abstract": "Soft stretchable materials are key for arising technologies such as stretchable electronics or batteries, smart textiles, biomedical devices, tissue engineering and soft robotics. Recent attempts to design such materials, via e.g. micro-patterning of wavy fibres on soft substrates, polymer engineering at the molecular level or even kirigami techniques, provide appealing prospects but suffer drawbacks impacting the material viability: complexity of manufacturing, fatigue or failure upon cycling, restricted range of materials or biological incompatibility. Here, we report a universal strategy to design highly stretchable, self-assembling and fatigue-resistant synthetic fabrics. Our approach finds its inspiration in the mechanics of living animal cells that routinely encounter and cope with extreme deformations, e.g. with the engulfment of large intruders by macrophages, squeezing and stretching of immune cells in tiny capillaries or shrinking/swelling of neurons upon osmotic stimuli. All these large instant deformations are actually mediated and buffered by membrane reserves available in the form of microvilli, membrane folds or endomembrane that can be recruited on demand. We synthetically mimicked this behavior by creating nanofibrous liquid-infused tissues spontaneously forming surface reserves whose unfolding fuels any imposed shape change. Our process, relying only on geometry, elasticity and capillarity, allows to endow virtually any material with high stretchability and reversibility, making it straightforward to implement additional mechanical, electrical or chemical functions. We illustrate this with proof-of-concept activable capillary muscles, adaptable slippery liquid infused porous surfaces and stretchable basic printed electronic circuits.",
-        "doi": null,
-        "pmcid": null,
-        "arxiv_id": "1709.05228",
-        "pdf_url": "https://arxiv.org/pdf/1709.05228.pdf",
-        "status": "ready_to_download"
-    },
-    {
-        "title": "Fully Automatic Liquid Metal Printer towards Personal Electronics Manufacture",
-        "abstract": "Printed electronics is quickly emerging with tremendous value in a wide variety of latest electrical engineering areas. However, restricted to the rather limited conductive inks and printing strategies, the currently existing electronics manufacturing tools are generally complicated, expensive, time, material, water and energy consuming, and thus mainly restricted to the industrial use. Here from an alternative way, the present article demonstrated for the first time an entirely automatic printing system for personal electronics manufacturing through introducing a composite liquid metal ink delivery and printing mechanism to overcome the large surface tension facing the solution, and integrating it with the notebook computer controlling algorithm. With the developed printer, any desired electronically conductive patterns spanning from single wires to various complex structures like integrated circuit (IC), antenna, PCB, RFID, electronic greeting cards, decoration arts, classical buildings (White House, Great Wall etc.) or more do-it-yourself (DIY) circuits were demonstrated to be printed out in a moment with high precision. And the total cost for the whole system has reached personal affordability, which is hard to offer by so far the state of the art technologies. Some fundamental fluid dynamics mechanisms related to the proposed tapping mode enabled reliable printing and adhesion of the liquid metal electronics on the flexible substrate was systematically disclosed through theoretical interpretation and experimental measurements. This clearly beyond-the-lab technology and pervasively available liquid metal printer opens the way for large scale home level electronics making in the coming time.",
-        "doi": null,
-        "pmcid": null,
-        "arxiv_id": "1312.0617",
-        "pdf_url": "https://arxiv.org/pdf/1312.0617.pdf",
-        "status": "ready_to_download"
-    },
-    {
-        "title": "Atomized Spraying of Liquid Metal Droplets on Desired Substrate Surfaces as a Generalized Way for Ubiquitous Printed Electronics",
-        "abstract": "A direct electronics printing technique through atomized spraying for patterning room temperature liquid metal droplets on desired substrate surfaces is proposed and experimentally demonstrated for the first time. This method has generalized purpose and is highly flexible and capable of fabricating electronic components on any desired target objects, with either flat or rough surfaces, made of different materials, or different orientations from 1-D to 3-D geometrical configurations. With a pre-designed mask, the liquid metal ink can be directly deposited on the substrate to form various specific patterns which lead to the rapid prototyping of electronic devices. Further, extended printing strategies were also suggested to illustrate the adaptability of the method such that the natural porous structure can be adopted to offer an alternative way of making transparent conductive film with an optical transmittance of 47% and a sheet resistance of 5.167Ω/O. Different from the former direct writing technology where large surface tension and poor adhesion between the liquid metal and the substrate often impede the flexible printing process, the liquid metal here no longer needs to be pre-oxidized to guarantee its applicability on target substrates. One critical mechanism was found as that the atomized liquid metal microdroplets can be quickly oxidized in the air due to its large specific surface area, resulting in a significant increase of the adhesive capacity and thus firm deposition of the ink to the substrate. This study established a generalized way for pervasively and directly printing electronics on various substrates which are expected to be significant in a wide spectrum of electrical engineering areas.",
-        "doi": "10.1007/s00339-013-8191-4",
-        "pmcid": null,
-        "arxiv_id": "1311.2158",
-        "pdf_url": "https://arxiv.org/pdf/1311.2158",
+        "arxiv_id": "1004.2268",
+        "pdf_url": "https://arxiv.org/pdf/1004.2268",
         "status": "ready_to_download"
     }
 ]

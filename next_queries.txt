@@ -1,4 +1,4 @@
-abs:"flexible" OR abs:"wearable" OR abs:"rectenna" AND abs:"energy harvesting" AND abs:"dosimeter"
-abs:"low-power" OR abs:"sub-microwatt" AND abs:"RF sensing" OR abs:"EMF monitoring" AND abs:"embedded"
-abs:"printed electronics" OR abs:"flexible sensor" AND abs:"RF" OR abs:"electromagnetic" AND abs:"power management"
-(wearable OR flexible) AND (dosimeter OR sensor) AND (radiofrequency OR electromagnetic) AND (energy harvesting OR low-power)
+abs:"E-field probe" OR abs:"near-field calibration" OR abs:"SAR measurement" OR abs:"RF field mapping"
+abs:"antenna calibration" OR abs:"dosimetry metrology" OR abs:"RF radiation safety" OR abs:"EMC measurement"
+abs:"field probe characterization" OR abs:"reverberation chamber" OR abs:"anechoic measurement" OR abs:"sensor uncertainty analysis"
+"personal dosimeter" AND "RF" AND "wearable" AND "calibration" AND "exposure assessment"
