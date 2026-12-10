@@ -1,4 +1,4 @@
-abs:"antenna" AND (abs:"dosimeter" OR abs:"E-field" OR abs:"SAR")
-abs:"planar antenna" AND (abs:"wearable" OR abs:"broadband" OR abs:"flexible")
-abs:"sensor array" AND (abs:"near-field" OR abs:"electromagnetic exposure" OR abs:"RF measurement")
-"wearable" AND "dosimeter" AND ("radiofrequency" OR "electromagnetic field") AND ("hardware" OR "sensor")
+abs:"flexible" OR abs:"wearable" OR abs:"rectenna" AND abs:"energy harvesting" AND abs:"dosimeter"
+abs:"low-power" OR abs:"sub-microwatt" AND abs:"RF sensing" OR abs:"EMF monitoring" AND abs:"embedded"
+abs:"printed electronics" OR abs:"flexible sensor" AND abs:"RF" OR abs:"electromagnetic" AND abs:"power management"
+(wearable OR flexible) AND (dosimeter OR sensor) AND (radiofrequency OR electromagnetic) AND (energy harvesting OR low-power)
