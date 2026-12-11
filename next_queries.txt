@@ -1,4 +1,4 @@
-abs:"E-field probe" OR abs:"near-field calibration" OR abs:"SAR measurement" OR abs:"RF field mapping"
-abs:"antenna calibration" OR abs:"dosimetry metrology" OR abs:"RF radiation safety" OR abs:"EMC measurement"
-abs:"field probe characterization" OR abs:"reverberation chamber" OR abs:"anechoic measurement" OR abs:"sensor uncertainty analysis"
-"personal dosimeter" AND "RF" AND "wearable" AND "calibration" AND "exposure assessment"
+abs:"low-power" OR abs:"embedded" OR abs:"DSP" OR abs:"real-time" AND abs:"RF" OR abs:"dosimeter"
+abs:"peak detection" OR abs:"RMS" OR abs:"log-detector" OR abs:"envelope" AND abs:"RF" OR abs:"EMF"
+abs:"spectrum sensing" OR abs:"frequency-selective" OR abs:"filtering" OR abs:"quantization" AND abs:"wearable" OR abs:"RF"
+(wearable OR "body-worn") AND (dosimeter OR "exposure monitoring") AND (sensor OR "hardware")
