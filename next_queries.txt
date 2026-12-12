@@ -1,4 +1,4 @@
-abs:"low-power" OR abs:"embedded" OR abs:"DSP" OR abs:"real-time" AND abs:"RF" OR abs:"dosimeter"
-abs:"peak detection" OR abs:"RMS" OR abs:"log-detector" OR abs:"envelope" AND abs:"RF" OR abs:"EMF"
-abs:"spectrum sensing" OR abs:"frequency-selective" OR abs:"filtering" OR abs:"quantization" AND abs:"wearable" OR abs:"RF"
-(wearable OR "body-worn") AND (dosimeter OR "exposure monitoring") AND (sensor OR "hardware")
+abs:"FPGA" OR abs:"DSP" OR abs:"real-time signal processing" AND abs:"RF" OR abs:"microwave" OR abs:"electromagnetic"
+abs:"log-detector" OR abs:"RMS power detector" OR abs:"SDR" AND abs:"dynamic range" OR abs:"calibration"
+abs:"frequency-selective" OR abs:"spectrum sensing" OR abs:"band-pass" AND abs:"embedded" OR abs:"hardware"
+"wearable" AND "dosimeter" AND ("exposure" OR "SAR" OR "E-field") AND "sensor"

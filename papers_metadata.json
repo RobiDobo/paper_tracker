@@ -1,1 +1,38 @@
-[]
+[
+    {
+        "title": "CADRE: Card-Agnostic Domain-Aligned RF Embeddings for Virtual PIN Pads on Passive NFC Cards",
+        "abstract": "Near Field Communication (NFC) cards are widely used for identification, but their passive nature often limits the ability to incorporate additional security mechanisms. As a result, anyone holding the card may be incorrectly recognized as an authenticated user. To overcome this limitation, this paper presents a secure manual password input framework using a virtual PIN pad for passive NFC cards. Users input passwords by pressing designated regions on the card, which induces measurable impedance variations in the NFC antenna. These variations change the RF signals subtly, and a deep learning model is used to infer the intended password from the resulting signal patterns. A key challenge is that identical press interactions can produce significantly different responses across NFC cards, which yields unreliable recognition. To address this, we introduce a lightweight recognition approach that operates directly within the RF feature space at the penultimate layer of a temporal neural encoder. An adversarial domain-alignment module reshapes virtual PIN pad press-response embeddings into compact, card-invariant clusters, which enables stable and consistent recognition across heterogeneous cards. To support model training and evaluation, a reconfigurable software-defined radio (SDR) testbed is developed, and PIN pad press-response data are collected from commercially available ISO/IEC 15693 cards. Recognition is performed using a Mahalanobis distance metric derived from a calibration-based covariance model that captures feature correlations. Experimental results show that the proposed system achieves a 98.20\\% recognition acceptance rate and remains robust under substantial noise degradation. The framework is fully card-agnostic and can be seamlessly integrated into existing NFC infrastructures.",
+        "doi": null,
+        "pmcid": null,
+        "arxiv_id": "2604.17192",
+        "pdf_url": "https://arxiv.org/pdf/2604.17192.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "A Self-Calibrating SDR for High Fidelity Beam- and Null-forming Arrays",
+        "abstract": "Null forming is increasingly essential in modern wireless systems for spectrum-sharing, anti-jamming, and covert communications in contested and congested environments. Achieving deep nulls, however, is far more demanding than conventional beam steering: nulls are intrinsically narrow, and even small phase, timing, or gain mismatches across RF chains can significantly degrade suppression. This work develops and validates a self-calibrating SDR architecture tailored for high-fidelity null forming using a compact reference transmitter directionally coupled to the antenna feeds. We demonstrate the effectiveness of the approach through simulation and experimental measurements on an SDR platform operating from 3.0 to 3.5GHz, a band of growing importance for Department of Defense spectrum-sharing initiatives.",
+        "doi": null,
+        "pmcid": null,
+        "arxiv_id": "2604.02498",
+        "pdf_url": "https://arxiv.org/pdf/2604.02498.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "Sim2Real Deep Transfer for Per-Device CFO Calibration",
+        "abstract": "Carrier Frequency Offset (CFO) estimation in Orthogonal Frequency Division Multiplexing (OFDM) systems faces significant performance degradation across heterogeneous software-defined radio (SDR) platforms due to uncalibrated hardware impairments. Existing deep neural network (DNN)-based approaches lack device-level adaptation, limiting their practical deployment. This paper proposes a Sim2Real transfer learning framework for per-device CFO calibration, combining simulation-driven pretraining with lightweight receiver adaptation. A backbone DNN is pre-trained on synthetic OFDM signals incorporating parametric hardware distortions (e.g., phase noise, IQ imbalance), enabling generalized feature learning without costly cross-device data collection. Subsequently, only the regression layers are fine-tuned using $1,000$ real frames per target device, preserving hardware-agnostic knowledge while adapting to device-specific impairments. Experiments across three SDR families (USRP B210, USRP N210, HackRF One) achieve $30\\times$ BER reduction compared to conventional CP-based methods under indoor multipath conditions. The framework bridges the simulation-to-reality gap for robust CFO estimation, enabling cost-effective deployment in heterogeneous wireless systems.",
+        "doi": null,
+        "pmcid": null,
+        "arxiv_id": "2601.10264",
+        "pdf_url": "https://arxiv.org/pdf/2601.10264.pdf",
+        "status": "ready_to_download"
+    },
+    {
+        "title": "Real-Time High-Accuracy Digital Wireless Time, Frequency, and Phase Calibration For Coherent Distributed Antenna Arrays",
+        "abstract": "This work presents a fully-digital high-accuracy real-time calibration procedure for frequency and time alignment of open-loop wirelessly coordinated coherent distributed antenna array (CDA) modems, enabling radio frequency (RF) phase coherence of spatially separated commercial off-the-shelf (COTS) software-defined radios (SDRs) without cables or external references such as global navigation satellite system (GNSS). Building on previous work using high-accuracy spectrally-sparse time of arrival (ToA) waveforms and a multi-step ToA refinement process, a high-accuracy two-way time transfer (TWTT)-based timefrequency coordination approach is demonstrated. Due to the two-way nature of the high-accuracy TWTT approach, the time and frequency estimates are Doppler and multi-path tolerant, so long as the channel is reciprocal over the synchronization epoch. This technique is experimentally verified using COTS SDRs in a lab environment in static and dynamic scenarios and with significant multipath scatterers. Time, frequency, and phase stability were evaluated by beamforming over coaxial cables to an oscilloscope which achieved time and phase precisions of ~60 ps-70 ps, with median coherent gains above 99 % using optimized coordination parameters, and a beamforming frequency root-mean-square error (RMSE) of 3.73 ppb in a dynamic scenario. Finally, experiments were conducted to compare the performance of this technique with previous works using an analog continuous-wave two-tone (CWTT) frequency reference technique in both static and dynamic settings.",
+        "doi": "10.1109/TMTT.2025.3639461",
+        "pmcid": null,
+        "arxiv_id": "2506.07267",
+        "pdf_url": "https://arxiv.org/pdf/2506.07267.pdf",
+        "status": "ready_to_download"
+    }
+]
