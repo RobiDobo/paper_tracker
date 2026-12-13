@@ -1,4 +1,4 @@
-abs:"FPGA" OR abs:"DSP" OR abs:"real-time" OR abs:"peak detection" AND abs:"RF" AND abs:"measurement"
-abs:"SDR" OR abs:"software defined radio" OR abs:"digital signal processing" OR abs:"decimation" AND abs:"RF" AND abs:"calibration"
-abs:"envelope detector" OR abs:"RMS" OR abs:"dynamic range" OR abs:"sampling" AND abs:"RF" AND abs:"dosimeter"
-(mesh_descriptor:"Wearable Electronic Devices" OR mesh_descriptor:"Monitoring, Ambulatory") AND (mesh_descriptor:"Electromagnetic Fields" OR "RF exposure") AND "sensor"
+abs:"Vivaldi antenna" OR abs:"broadband microstrip antenna" OR abs:"planar sensor array" OR abs:"RF energy harvesting antenna"
+abs:"near-field probe" OR abs:"electromagnetic field sensor" OR abs:"E-field measurement" OR abs:"isotropic antenna"
+abs:"flexible antenna" OR abs:"wearable antenna" OR abs:"reconfigurable antenna array" OR abs:"fractal antenna design"
+(TITLE:"wearable" OR TITLE:"dosimeter") AND (TITLE:"sensor" OR TITLE:"antenna") AND (MH_EXP:"Electromagnetic Fields" OR MH_EXP:"Equipment Design")
