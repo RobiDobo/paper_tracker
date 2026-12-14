@@ -1,4 +1,4 @@
-abs:"Vivaldi antenna" OR abs:"broadband microstrip antenna" OR abs:"planar sensor array" OR abs:"RF energy harvesting antenna"
-abs:"near-field probe" OR abs:"electromagnetic field sensor" OR abs:"E-field measurement" OR abs:"isotropic antenna"
-abs:"flexible antenna" OR abs:"wearable antenna" OR abs:"reconfigurable antenna array" OR abs:"fractal antenna design"
-(TITLE:"wearable" OR TITLE:"dosimeter") AND (TITLE:"sensor" OR TITLE:"antenna") AND (MH_EXP:"Electromagnetic Fields" OR MH_EXP:"Equipment Design")
+abs:"Vivaldi antenna" OR abs:"broadband planar antenna" OR abs:"conformal antenna array" OR abs:"wearable antenna sensor"
+abs:"E-field probe" OR abs:"near-field measurement" OR abs:"electromagnetic dosimetry" OR abs:"RF exposure assessment"
+abs:"frequency selective surface" OR abs:"metamaterial antenna" OR abs:"compact RF sensor" OR abs:"rectenna"
+(wearable OR "personal monitor") AND ("RF exposure" OR "EMF dosimetry" OR "E-field sensor") AND (antenna OR hardware)
