@@ -1,4 +1,4 @@
-abs:"RF signal classification" OR abs:"cyclostationary feature detection" OR abs:"wideband spectrum sensing"
-abs:"FPGA real-time digital down-conversion" OR abs:"embedded RMS power detection" OR abs:"compressive sensing RF"
-abs:"adaptive thresholding" OR abs:"high dynamic range signal processing" OR abs:"RF energy harvesting calibration"
-(EMF dosimeter OR RF personal exposure) AND (wearable sensor OR hardware design) AND (real-time processing)
+abs:"broadband" OR abs:"Vivaldi" OR abs:"antenna array" OR abs:"planar" OR abs:"rectenna"
+abs:"E-field probe" OR abs:"near-field" OR abs:"isotropic sensor" OR abs:"EMF sensing" OR abs:"dielectric characterization"
+abs:"RF metrology" OR abs:"calibration" OR abs:"time-domain" OR abs:"microwave spectroscopy" OR abs:"hardware-in-the-loop"
+(TITLE:"wearable" OR TITLE:"dosimeter") AND (TITLE:"antenna" OR TITLE:"RF" OR TITLE:"exposure")
