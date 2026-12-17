@@ -1,4 +1,4 @@
-abs:"field-programmable gate array" OR abs:"FPGA" OR abs:"digital signal processing" OR abs:"DSP" AND abs:"radio frequency" OR abs:"RF" AND abs:"real-time" OR abs:"low-latency"
-abs:"software defined radio" OR abs:"SDR" AND abs:"spectrum sensing" OR abs:"power estimation" AND abs:"calibration" OR abs:"dynamic range"
-abs:"compressive sensing" OR abs:"sampling" OR abs:"peak-to-average power ratio" OR abs:"PAPR" AND abs:"RF" OR abs:"microwave" AND abs:"measurement"
-"personal dosimetry" OR "radiofrequency" AND "wearable sensor" OR "measurement hardware" AND "exposure assessment"
+abs:"radio frequency" AND abs:"calibration" AND (abs:"field probe" OR abs:"dosimetry" OR abs:"sensor")
+abs:"microwave" AND abs:"metrology" AND (abs:"uncertainty" OR abs:"traceability" OR abs:"measurement")
+abs:"electromagnetic" AND abs:"calibration" AND (abs:"array" OR abs:"antenna" OR abs:"dynamic range")
+(rf OR microwave) AND (dosimetry OR exposure) AND (wearable OR personal) AND (measurement OR sensor OR hardware)
