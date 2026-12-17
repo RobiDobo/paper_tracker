@@ -1,4 +1,4 @@
-abs:"radio frequency" AND abs:"calibration" AND (abs:"field probe" OR abs:"dosimetry" OR abs:"sensor")
-abs:"microwave" AND abs:"metrology" AND (abs:"uncertainty" OR abs:"traceability" OR abs:"measurement")
-abs:"electromagnetic" AND abs:"calibration" AND (abs:"array" OR abs:"antenna" OR abs:"dynamic range")
-(rf OR microwave) AND (dosimetry OR exposure) AND (wearable OR personal) AND (measurement OR sensor OR hardware)
+abs:"calibration" OR abs:"metrology" OR abs:"traceability" OR abs:"E-field sensor"
+abs:"RF dosimeter" OR abs:"SAR probe" OR abs:"electromagnetic field" OR abs:"field strength"
+abs:"antenna array calibration" OR abs:"dynamic range expansion" OR abs:"phase correction" OR abs:"SDR calibration"
+"personal dosimeter" AND "RF exposure" AND "wearable" AND "calibration"
