@@ -1,4 +1,4 @@
-abs:"broadband" OR abs:"Vivaldi" OR abs:"antenna array" OR abs:"planar" OR abs:"rectenna"
-abs:"E-field probe" OR abs:"near-field" OR abs:"isotropic sensor" OR abs:"EMF sensing" OR abs:"dielectric characterization"
-abs:"RF metrology" OR abs:"calibration" OR abs:"time-domain" OR abs:"microwave spectroscopy" OR abs:"hardware-in-the-loop"
-(TITLE:"wearable" OR TITLE:"dosimeter") AND (TITLE:"antenna" OR TITLE:"RF" OR TITLE:"exposure")
+abs:"field-programmable gate array" OR abs:"FPGA" OR abs:"digital signal processing" OR abs:"DSP" AND abs:"radio frequency" OR abs:"RF" AND abs:"real-time" OR abs:"low-latency"
+abs:"software defined radio" OR abs:"SDR" AND abs:"spectrum sensing" OR abs:"power estimation" AND abs:"calibration" OR abs:"dynamic range"
+abs:"compressive sensing" OR abs:"sampling" OR abs:"peak-to-average power ratio" OR abs:"PAPR" AND abs:"RF" OR abs:"microwave" AND abs:"measurement"
+"personal dosimetry" OR "radiofrequency" AND "wearable sensor" OR "measurement hardware" AND "exposure assessment"
