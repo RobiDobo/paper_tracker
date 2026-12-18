@@ -1,4 +1,4 @@
-abs:"FPGA" OR abs:"DSP" OR abs:"software-defined radio" OR abs:"real-time signal processing" OR abs:"channelization"
-abs:"dynamic range" OR abs:"ADC" OR abs:"baseband processing" OR abs:"digital down conversion" OR abs:"sampling rate"
-abs:"calibration" OR abs:"phase correction" OR abs:"frequency estimation" OR abs:"spectral sensing" OR abs:"peak detection"
-(FMCW OR "RF dosimeter" OR "E-field sensor" OR "microwave monitoring") AND ("wearable" OR "personal exposure" OR "real-time monitoring")
+abs:"electromagnetic field" AND abs:"probe calibration" AND abs:"uncertainty budget"
+abs:"RF dosimeter" AND abs:"metrology" AND abs:"antenna calibration"
+abs:"field strength measurement" AND abs:"calibration algorithm" AND abs:"SAR measurement"
+(KEYWORD:"wearable sensor" OR KEYWORD:"dosimetry") AND (KEYWORD:"metrology" OR KEYWORD:"calibration") AND KEYWORD:"radiofrequency"
