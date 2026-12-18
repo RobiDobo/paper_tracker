@@ -1,4 +1,4 @@
-abs:"electromagnetic field" AND abs:"probe calibration" AND abs:"uncertainty budget"
-abs:"RF dosimeter" AND abs:"metrology" AND abs:"antenna calibration"
-abs:"field strength measurement" AND abs:"calibration algorithm" AND abs:"SAR measurement"
-(KEYWORD:"wearable sensor" OR KEYWORD:"dosimetry") AND (KEYWORD:"metrology" OR KEYWORD:"calibration") AND KEYWORD:"radiofrequency"
+abs:"radio frequency" AND abs:"calibration" AND (abs:"metrology" OR abs:"uncertainty" OR abs:"probe")
+abs:"EMF" AND abs:"dosimetry" AND (abs:"sensor" OR abs:"calibration" OR abs:"metrology")
+abs:"microwave" AND abs:"power measurement" AND (abs:"calibration" OR abs:"dynamic range" OR abs:"detector")
+"wearable" AND "dosimeter" AND ("calibration" OR "metrology" OR "field strength" OR "electromagnetic")
