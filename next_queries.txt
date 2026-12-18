@@ -1,4 +1,4 @@
-abs:"field probe" OR abs:"antenna calibration" OR abs:"dosimetry metrology"
-abs:"traceability" OR abs:"uncertainty analysis" OR abs:"microwave sensor calibration"
-abs:"vector network analyzer" OR abs:"S-parameter measurement" OR abs:"field strength measurement"
-"radiofrequency" AND "dosimetry" AND "wearable" AND "calibration"
+abs:"FPGA" OR abs:"DSP" OR abs:"software-defined radio" OR abs:"real-time signal processing" OR abs:"channelization"
+abs:"dynamic range" OR abs:"ADC" OR abs:"baseband processing" OR abs:"digital down conversion" OR abs:"sampling rate"
+abs:"calibration" OR abs:"phase correction" OR abs:"frequency estimation" OR abs:"spectral sensing" OR abs:"peak detection"
+(FMCW OR "RF dosimeter" OR "E-field sensor" OR "microwave monitoring") AND ("wearable" OR "personal exposure" OR "real-time monitoring")
