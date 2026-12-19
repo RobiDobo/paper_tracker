@@ -1,4 +1,4 @@
-abs:"wearable" AND abs:"RF" AND abs:"energy harvesting" OR abs:"power management"
-abs:"flexible antenna" AND abs:"dosimeter" OR abs:"electromagnetic exposure"
-abs:"low-power" AND abs:"RF front-end" AND abs:"embedded signal processing"
-(wearable OR "personal monitor") AND "radiofrequency exposure" AND "sensor hardware"
+abs:"FPGA" OR abs:"DSP" OR abs:"real-time" AND abs:"RF" AND abs:"spectrum sensing"
+abs:"dynamic range" OR abs:"ADC" OR abs:"sampling" AND abs:"RF" AND abs:"dosimetry"
+abs:"calibration" OR abs:"phase correction" OR abs:"beamforming" AND abs:"SDR" AND abs:"embedded"
+(TI:"wearable" OR TI:"dosimeter") AND (TI:"EMF" OR TI:"exposure") AND (TI:"sensor" OR TI:"hardware")
