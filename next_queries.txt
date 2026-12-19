@@ -1,4 +1,4 @@
-abs:"radio frequency" AND abs:"calibration" AND (abs:"metrology" OR abs:"uncertainty" OR abs:"probe")
-abs:"EMF" AND abs:"dosimetry" AND (abs:"sensor" OR abs:"calibration" OR abs:"metrology")
-abs:"microwave" AND abs:"power measurement" AND (abs:"calibration" OR abs:"dynamic range" OR abs:"detector")
-"wearable" AND "dosimeter" AND ("calibration" OR "metrology" OR "field strength" OR "electromagnetic")
+abs:"FPGA" OR abs:"DSP" OR abs:"decimation" OR abs:"channelization" OR abs:"polyphase filter bank"
+abs:"real-time" OR abs:"spectrum sensing" OR abs:"energy detection" OR abs:"cyclostationary feature detection"
+abs:"dynamic range" OR abs:"ADC" OR abs:"logarithmic detector" OR abs:"peak-to-average power ratio"
+"wearable" AND "dosimeter" AND ("exposure assessment" OR "RF-EMF" OR "non-ionizing radiation")
