@@ -1,4 +1,4 @@
-abs:"wearable" AND (abs:"RF" OR abs:"dosimeter") AND (abs:"energy harvesting" OR abs:"low-power")
-abs:"flexible" AND (abs:"antenna" OR abs:"sensor") AND (abs:"microwave" OR abs:"RF-exposure")
-abs:"embedded" AND (abs:"signal processing" OR "RMS detection") AND (abs:"RF power" OR "EMF measurement")
-(wearable OR personal) AND (dosimeter OR "exposure assessment") AND (hardware OR "monitoring sensor")
+abs:"wearable" OR abs:"dosimeter" OR abs:"rf sensor" AND abs:"low-power" OR abs:"energy harvesting"
+abs:"flexible antenna" OR abs:"flexible electronics" AND abs:"microwave" OR abs:"emf sensing"
+abs:"signal processing" OR abs:"embedded" AND abs:"rms detector" OR abs:"field strength" AND abs:"wearable"
+"personal dosimeter" OR "rf exposure" OR "wearable sensor" AND "hardware" AND "monitoring"
