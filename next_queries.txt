@@ -1,4 +1,4 @@
-abs:"calibration" OR abs:"metrology" OR abs:"uncertainty" AND abs:"RF" OR abs:"EMF" OR abs:"dosimeter"
-abs:"traceability" OR abs:"field probe" OR abs:"sensor calibration" AND abs:"microwave" OR abs:"electromagnetic"
-abs:"gain flatness" OR abs:"calibration algorithm" OR abs:"RF sensor" AND abs:"dynamic range" OR abs:"sensitivity"
-(wearable OR personal) AND (dosimeter OR "exposure assessment") AND (hardware OR sensor OR "calibration")
+abs:"wearable" AND (abs:"RF" OR abs:"dosimeter") AND (abs:"energy harvesting" OR abs:"low-power")
+abs:"flexible" AND (abs:"antenna" OR abs:"sensor") AND (abs:"microwave" OR abs:"RF-exposure")
+abs:"embedded" AND (abs:"signal processing" OR "RMS detection") AND (abs:"RF power" OR "EMF measurement")
+(wearable OR personal) AND (dosimeter OR "exposure assessment") AND (hardware OR "monitoring sensor")
