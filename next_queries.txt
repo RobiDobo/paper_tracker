@@ -1,4 +1,4 @@
-abs:"FPGA" OR abs:"DSP" OR abs:"real-time" AND abs:"RF" AND abs:"spectrum sensing"
-abs:"dynamic range" OR abs:"ADC" OR abs:"sampling" AND abs:"RF" AND abs:"dosimetry"
-abs:"calibration" OR abs:"phase correction" OR abs:"beamforming" AND abs:"SDR" AND abs:"embedded"
-(TI:"wearable" OR TI:"dosimeter") AND (TI:"EMF" OR TI:"exposure") AND (TI:"sensor" OR TI:"hardware")
+abs:"wearable" OR abs:"low-power" OR abs:"energy harvesting" AND abs:"RF" OR abs:"EMF" OR abs:"dosimeter"
+abs:"flexible electronics" OR abs:"antenna" OR abs:"sensor" AND abs:"RF" OR abs:"microwave" OR abs:"wireless power"
+abs:"embedded" OR abs:"DSP" OR abs:"SDR" AND abs:"calibration" OR abs:"signal processing" OR abs:"E-field"
+"wearable sensor" AND "RF" AND "dosimetry" AND "hardware"
