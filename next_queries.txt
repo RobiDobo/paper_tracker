@@ -1,4 +1,4 @@
-abs:"wearable" AND abs:"RF" AND abs:"energy harvesting" AND abs:"dosimeter"
-abs:"flexible" AND abs:"antenna" AND abs:"on-body" AND abs:"electromagnetic"
-abs:"low-power" AND abs:"RF" AND abs:"sensor" AND abs:"embedded" AND abs:"front-end"
-(wearable OR "personal" OR "body-worn") AND (dosimeter OR "RF exposure" OR "EMF" OR "field strength") AND ("hardware" OR "sensor")
+abs:"RF dosimeter" OR abs:"electromagnetic field probe calibration" OR abs:"SAR measurement uncertainty"
+abs:"microwave power sensor" OR abs:"E-field sensor metrology" OR abs:"vector network analyzer calibration"
+abs:"RF power detector" OR abs:"antenna factor" OR abs:"field strength measurement"
+"RF dosimetry" AND "wearable" AND "calibration" AND "personal exposure"
