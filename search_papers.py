@@ -80,28 +80,26 @@ use_gemini_only = False
 def check_relevance(title, abstract):
     global current_api_tier
     if not abstract: return "NO"
-    
-    prompt = f"""You are a research assistant evaluating papers for an RF engineering project.
-My project is: "Designing a frequency-selective personal RF/EMF dosimeter".
 
-Is this paper USEFUL as a reference for building this hardware?
+    prompt = f"""You are a strict research assistant filtering papers for ONE hardware project:
+"Designing a frequency-selective personal RF/EMF dosimeter".
 
-Say "YES" if the paper is about any of these ADJACENT HARDWARE/SOFTWARE TOPICS:
-- Antennas & Sensor Arrays (broadband, flexible, UWB, array design).
-- RF Measurement & Metrology (E-field probes, calibration, SAR phantoms, spectrum sensing).
-- RF Signal Processing & Software (SDR, envelope detectors, log-detectors, peak detection, RMS, embedded DSP).
-- Low-Power Wearable Hardware (flexible circuits, energy harvesting for sensors).
+Say "YES" ONLY if the paper directly contributes to:
+- RF/EMF dosimetry, personal exposure meters, SAR/absorbed power density, or exposure surveys.
+- E-field/H-field probes, antenna factors, TEM/GTEM/anechoic calibration, tissue phantoms, or measurement uncertainty.
+- Wideband/isotropic/wearable sensor antennas intended for RF field sensing or dosimetry.
+- SDR/RF front-end receivers, RF switches, envelope/log/RMS power detectors, or embedded DSP for RF power/field measurement.
 
-Say "NO" if the paper is purely about:
-- Pure biology or health effects (e.g., cancer, cells).
-- Ionizing radiation (X-rays, radiotherapy).
-- Telecom network optimization (Massive MIMO, base stations, satellite comms without sensor hardware).
+Say "NO" if the paper is mainly about:
+- Pure biology/medicine/cancer/ionizing radiation.
+- Base stations, Massive MIMO, satellite/foldable arrays, 5G/6G network optimization, or wireless security.
+- Radio astronomy, cryogenic/SIS mixers, radar/SAR imaging, memristors, optics, additive manufacturing, or acoustics.
 
 Answer ONLY with "YES" or "NO".
 
 Title: {title}
 Abstract: {abstract}"""
-    
+
     # Waterfall logic: Try Tier 1, if it fails move to Tier 2, etc.
     while current_api_tier <= 3:
         enforce_rate_limit() # edit this to handle rate limiter
@@ -115,10 +113,10 @@ Abstract: {abstract}"""
             elif current_api_tier == 3:
                 response = client_gemini_35.chat.completions.create(
                     model="gemini-3.5-flash-lite", messages=[{"role": "user", "content": prompt}], timeout=30)
-            
+
             # If we get here, the API call succeeded!
             return "YES" if "YES" in response.choices[0].message.content.strip().upper() else "NO"
-            
+
         except Exception as e:
             error_msg = str(e)
             if "429" in error_msg or "Rate limit" in error_msg:
@@ -128,7 +126,7 @@ Abstract: {abstract}"""
             else:
                 print(f"    ⚠️ AI Error on Tier {current_api_tier}: {error_msg}")
                 return "ERROR"
-                
+
     # If all 3 tiers fail
     print("    🛑 All API tiers exhausted for today.")
     return "ERROR"

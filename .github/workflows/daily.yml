@@ -5,21 +5,25 @@ on:
     - cron: '0 */4 * * *'
   workflow_dispatch: # Allows manual trigger from the GitHub UI
 
+concurrency:
+  group: daily-dosimetry-agent
+  cancel-in-progress: false # Never kill an active SQLite write mid-run
+
 jobs:
   run-agent:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 60
     permissions:
       contents: write # Needed to push the database back
 
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
-          python-version: '3.10'
+          python-version: '3.13'
 
       - name: Install Dependencies
         run: |
@@ -27,16 +31,29 @@ jobs:
           pip install requests feedparser openai pymupdf python-dotenv
 
       - name: Run Pipeline
+        continue-on-error: true
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python run_pipeline.py
+
+      - name: Backfill v2 Scores (Batched)
+        continue-on-error: true
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python backfill_scores.py --rescore --limit 60 --delay 4
+
+      - name: Rebuild Index
+        if: always()
+        continue-on-error: true
+        run: python build_index.py
 
       - name: Save Database and Summaries
         if: always() # Ensures this runs even if the pipeline hits an error
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add papers.db summaries/ papers_metadata.json next_queries.txt
+          git add papers.db summaries/ papers_metadata.json next_queries.txt INDEX.md
           git commit -m "Auto: Updated database and summaries [skip ci]" || echo "No changes to commit"
           git push

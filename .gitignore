@@ -1,1 +1,9 @@
 .env
+*.bak
+*.backup_*.db
+*.db-journal
+__pycache__/
+*.py[codz]
+downloads/
+*.db-wal
+*.db-shm

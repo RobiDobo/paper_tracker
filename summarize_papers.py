@@ -4,6 +4,7 @@ import time
 import pymupdf
 from openai import OpenAI
 from dotenv import load_dotenv
+from pathlib import Path
 
 load_dotenv()
 
@@ -71,9 +72,10 @@ def chunk_text(text, chunk_size=15000, overlap=500):
     return chunks
 
 def summarize_chunk(chunk, title, chunk_num, total_chunks):
-    prompt = f"""You are an expert in non-ionizing radiation dosimetry.
+    prompt = f"""You are a technical research analyst summarizing a scientific paper.
 Read this section (Part {chunk_num} of {total_chunks}) of the paper titled "{title}".
-Extract the key technical methods, data, and results related to dosimetry.
+Extract the actual core methods, measured metrics/hardware, and key results written in the text.
+Only mention RF/EMF dosimetry, SAR, or human exposure if this section explicitly discusses them — do NOT extrapolate or claim the method is useful for dosimetry unless the authors state it.
 Keep it brief (2-3 sentences).
 
 Text:
@@ -86,25 +88,23 @@ def generate_final_summary(title, chunk_summaries):
 
 {combined}
 
-Based on these details, provide a final structured summary:
-1. **Core Method**: What did they do?
-2. **Main Conclusions**: What were the key dosimetry results?
-3. **Limitations / Future Work**: What are the gaps mentioned by the authors?
+Based strictly on these details (do not invent or extrapolate applications), provide a structured summary:
+1. **Core Method**: What did the authors actually build, simulate, or measure?
+2. **Main Conclusions**: What were the actual quantitative results? (If the paper explicitly covers RF/EMF dosimetry, SAR, or exposure assessment, include those details; otherwise state plainly that it contains no dosimetry/exposure data.)
+3. **Limitations / Future Work**: What gaps are mentioned by the authors?
 """
     return call_llm(prompt)
     
 
 def process_file(filepath, filename):
-    
-    # --- NEW: Skip if already summarized ---
-    out_file = os.path.join("summaries", f"summary_{filename}.md")
-    if os.path.exists(out_file):
+    # Skip if already summarized anywhere inside summaries/ (flat or category subfolders)
+    target_name = f"summary_{filename}.md"
+    if any(Path("summaries").rglob(target_name)):
         return
-    # ---------------------------------------    
-    
-    
+    out_file = os.path.join("summaries", target_name)
+
     print(f"\nProcessing: {filename}")
-    
+
     if filename.endswith('.pdf'):
         raw_text = extract_text_from_pdf(filepath)
     elif filename.endswith('.txt'):
@@ -120,7 +120,7 @@ def process_file(filepath, filename):
 
     chunks = chunk_text(clean)
     print(f"    Split into {len(chunks)} chunks. Sending to LLM...")
-    
+
     chunk_summaries = []
     for i, chunk in enumerate(chunks, 1):
         print(f"    -> Processing chunk {i}/{len(chunks)}...")
@@ -128,10 +128,15 @@ def process_file(filepath, filename):
         if summary:
             chunk_summaries.append(summary)
         time.sleep(2) # Respect free API limits
-    
+
     print("    Generating final structured summary...")
     final = generate_final_summary(filename, chunk_summaries)
-    
+
+    # Guard against blank/failed LLM outputs before creating the file
+    if not final or len(final.strip()) < 50:
+        print("    ⚠️ Empty/failed LLM summary, skipping write so it retries later.")
+        return
+
     with open(out_file, 'w', encoding='utf-8') as f:
         f.write(f"# Summary for {filename}\n\n{final}")
     print(f"    ✅ Saved: {out_file}")
