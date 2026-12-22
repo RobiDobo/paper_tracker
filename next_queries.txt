@@ -1,4 +1,4 @@
-abs:"calibration" OR abs:"uncertainty" OR abs:"metrology" AND abs:"E-field" OR abs:"antenna"
-abs:"reverberation chamber" OR abs:"anechoic" OR abs:"field probe" AND abs:"measurement"
-abs:"traceability" OR abs:"calibration standard" OR abs:"insertion loss" AND abs:"radio frequency"
-(mesh_descriptor:"Wearable Electronic Devices" OR "wearable sensor") AND ("calibration" OR "metrology" OR "field strength" OR "dosimetry")
+abs:"spectrum sensing" OR abs:"power spectral density" OR abs:"peak detection algorithm" OR abs:"signal classification"
+abs:"radio frequency" OR abs:"RF dosimeter" OR abs:"energy detection" OR abs:"feature extraction" OR abs:"wideband sensing"
+abs:"compressive sensing" OR abs:"multitaper" OR abs:"Bayesian estimation" OR abs:"signal reconstruction" OR abs:"non-parametric estimation"
+"wearable" AND "dosimeter" AND "radio frequency" AND "exposure assessment" AND "sensor"
