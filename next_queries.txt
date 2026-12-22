@@ -1,4 +1,4 @@
-abs:"spectrum sensing" OR abs:"power spectral density" OR abs:"peak detection algorithm" OR abs:"signal classification"
-abs:"radio frequency" OR abs:"RF dosimeter" OR abs:"energy detection" OR abs:"feature extraction" OR abs:"wideband sensing"
-abs:"compressive sensing" OR abs:"multitaper" OR abs:"Bayesian estimation" OR abs:"signal reconstruction" OR abs:"non-parametric estimation"
-"wearable" AND "dosimeter" AND "radio frequency" AND "exposure assessment" AND "sensor"
+abs:"E-field probe calibration" OR abs:"antenna array calibration" OR abs:"vector network analyzer calibration"
+abs:"reverberation chamber" OR abs:"anecdotic chamber" OR abs:"electromagnetic field measurement uncertainty"
+abs:"SAR measurement" OR abs:"dosimeter calibration" OR abs:"RF power sensor metrology"
+(mesh:"Radiometry" OR mesh:"Electromagnetic Fields") AND "wearable" AND "calibration" AND "dosimeter"
