@@ -8,12 +8,12 @@ from datetime import datetime
 from pathlib import Path
 from urllib.parse import quote
 
-from db_manager import DB_NAME
+from db.db_manager import DB_NAME
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 SUMMARIES_DIR = ROOT / "summaries"
 INDEX_PATH = ROOT / "INDEX.md"
 

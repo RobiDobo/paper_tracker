@@ -12,7 +12,7 @@ from pathlib import Path
 
 import requests
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 DB_PATH = ROOT / "papers.db"
 USER_AGENT = "paper-tracker-link-resolver/1.0 (personal dissertation research)"
 

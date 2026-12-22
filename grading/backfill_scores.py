@@ -12,15 +12,15 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
-from db_manager import DB_NAME, init_db
-from llm_grader import call_llm
-from prefilter import prefilter
-from scorer import compute_final_score
+from db.db_manager import DB_NAME, init_db
+from grading.llm_grader import call_llm
+from grading.prefilter import prefilter
+from grading.scorer import compute_final_score
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 SUMMARIES_DIR = ROOT / "summaries"
 load_dotenv(ROOT / ".env")
 

@@ -8,7 +8,7 @@ def run_script(script_name, *args):
     print(f"🚀 RUNNING: {label}")
     print(f"{'='*60}\n")
     try:
-        subprocess.run(["python", script_name, *args], check=True)
+        subprocess.run(["python", "-m", script_name, *args], check=True)
         return True
     except subprocess.CalledProcessError:
         print(f"❌ Error running {label}. Moving to next step...")
@@ -28,17 +28,17 @@ def main():
 
         print(f"\n🔄 Starting New Loop (Elapsed time: {int((time.time() - start_time)/60)} mins)")
 
-        agent_success = run_script("agent_queries.py")
+        agent_success = run_script("pipeline.agent_queries.py")
         if not agent_success:
             print("🛑 Agent failed. We are likely completely out of API keys for today.")
             print("🛑 Stopping the pipeline to save GitHub Action minutes.")
             break
 
-        run_script("search_papers.py")
-        run_script("download_and_parse.py")
-        run_script("summarize_papers.py")
-        run_script("backfill_scores.py")
-        run_script("build_index.py", "--organize")
+        run_script("pipeline.search_papers.py")
+        run_script("pipeline.download_and_parse.py")
+        run_script("pipeline.summarize_papers.py")
+        run_script("grading.backfill_scores.py")
+        run_script("pipeline.build_index.py", "--organize")
 
         print("\n🏁 Pipeline loop complete. Sleeping for 1 minute...")
         time.sleep(60)

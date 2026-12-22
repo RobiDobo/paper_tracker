@@ -1,8 +1,7 @@
 import sqlite3
 from pathlib import Path
 
-DB_NAME = str(Path(__file__).resolve().parent / "papers.db")
-
+DB_NAME = str(Path(__file__).resolve().parent.parent / "papers.db")
 
 def init_db():
     conn = sqlite3.connect(DB_NAME)

@@ -8,7 +8,7 @@ from openai import OpenAI
 import feedparser
 import sys
 from dotenv import load_dotenv # <-- Add this
-from db_manager import init_db, is_paper_processed, mark_paper_processed
+from db.db_manager import init_db, is_paper_processed, mark_paper_processed
 import random
 
 load_dotenv() 

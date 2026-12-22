@@ -7,11 +7,11 @@ import sqlite3
 import time
 from pathlib import Path
 
-from llm_grader import call_llm
-from prefilter import prefilter
-from scorer import compute_final_score
+from grading.llm_grader import call_llm
+from grading.prefilter import prefilter
+from grading.scorer import compute_final_score
 
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 DB_NAME = str(BASE_DIR / "papers.db")
 SUMMARIES_DIR = BASE_DIR / "summaries"
 GOLD_PATH = BASE_DIR / "gold_set.json"

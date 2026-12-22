@@ -8,7 +8,8 @@ import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+
+ROOT = Path(__file__).resolve().parent.parent
 DB_PATH = ROOT / "papers.db"
 META_PATH = ROOT / "papers_metadata.json"
 

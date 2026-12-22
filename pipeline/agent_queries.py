@@ -1,10 +1,10 @@
 import os
 from openai import OpenAI
-from db_manager import get_accepted_and_rejected
+from db.db_manager import get_accepted_and_rejected
 from dotenv import load_dotenv
 import time
 import random
-from db_manager import init_db, get_accepted_and_rejected
+from db.db_manager import init_db, get_accepted_and_rejected
 
 load_dotenv()
 

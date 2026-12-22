@@ -11,9 +11,9 @@ from pathlib import Path
 
 import requests
 
-from db_manager import DB_NAME
+from db.db_manager import DB_NAME
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 METADATA_PATH = ROOT / "papers_metadata.json"
 DEFAULT_OUT_DIR = ROOT / "downloads"
 USER_AGENT = "paper-tracker-fetcher/1.0 (personal dissertation research)"
