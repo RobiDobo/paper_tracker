@@ -1,4 +1,4 @@
-abs:"RF dosimeter" OR abs:"electromagnetic field probe calibration" OR abs:"SAR measurement uncertainty"
-abs:"microwave power sensor" OR abs:"E-field sensor metrology" OR abs:"vector network analyzer calibration"
-abs:"RF power detector" OR abs:"antenna factor" OR abs:"field strength measurement"
-"RF dosimetry" AND "wearable" AND "calibration" AND "personal exposure"
+abs:"calibration" OR abs:"uncertainty" OR abs:"metrology" AND abs:"E-field" OR abs:"antenna"
+abs:"reverberation chamber" OR abs:"anechoic" OR abs:"field probe" AND abs:"measurement"
+abs:"traceability" OR abs:"calibration standard" OR abs:"insertion loss" AND abs:"radio frequency"
+(mesh_descriptor:"Wearable Electronic Devices" OR "wearable sensor") AND ("calibration" OR "metrology" OR "field strength" OR "dosimetry")
