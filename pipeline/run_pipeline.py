@@ -34,11 +34,11 @@ def main():
             print("🛑 Stopping the pipeline to save GitHub Action minutes.")
             break
 
-        run_script("pipeline.search_papers.py")
-        run_script("pipeline.download_and_parse.py")
-        run_script("pipeline.summarize_papers.py")
-        run_script("grading.backfill_scores.py")
-        run_script("pipeline.build_index.py", "--organize")
+        run_script("pipeline.search_papers")
+        run_script("pipeline.download_and_parse")
+        run_script("pipeline.summarize_papers")
+        run_script("grading.backfill_scores")
+        run_script("pipeline.build_index", "--organize")
 
         print("\n🏁 Pipeline loop complete. Sleeping for 1 minute...")
         time.sleep(60)
