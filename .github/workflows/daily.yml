@@ -47,7 +47,7 @@ jobs:
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python -m grading.backfill_scores --rescore --limit 60 --delay 4
+        run: python -m grading.backfill_scores --rescore --limit 60 --delay 8
 
       - name: Resolve Top-Hit Links
         continue-on-error: true
