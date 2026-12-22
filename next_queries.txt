@@ -1,4 +1,4 @@
-abs:"E-field probe calibration" OR abs:"antenna array calibration" OR abs:"vector network analyzer calibration"
-abs:"reverberation chamber" OR abs:"anecdotic chamber" OR abs:"electromagnetic field measurement uncertainty"
-abs:"SAR measurement" OR abs:"dosimeter calibration" OR abs:"RF power sensor metrology"
-(mesh:"Radiometry" OR mesh:"Electromagnetic Fields") AND "wearable" AND "calibration" AND "dosimeter"
+abs:"peak detection" OR abs:"envelope detection" OR abs:"logarithmic amplifier" OR abs:"RMS detector"
+abs:"spectral estimation" OR abs:"frequency-selective" OR abs:"power spectral density" OR abs:"FFT-based"
+abs:"digital signal processing" OR abs:"embedded system" OR abs:"real-time processing" OR abs:"sample rate"
+(personal dosimeter OR wearable sensor) AND (RF exposure OR electromagnetic field) AND (hardware OR circuit OR instrumentation)
