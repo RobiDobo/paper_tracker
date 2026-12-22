@@ -35,28 +35,28 @@ jobs:
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python -m pipeline.run_pipeline.py
+        run: python -m pipeline.run_pipeline
 
       - name: Archive Batch Links to DB
         if: always()
         continue-on-error: true
-        run: python -m links.backfill_links.py --current-only
+        run: python -m links.backfill_links --current-only
 
       - name: Backfill v2 Scores (Batched)
         continue-on-error: true
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python -m grading.backfill_scores.py --rescore --limit 60 --delay 4
+        run: python -m grading.backfill_scores --rescore --limit 60 --delay 4
 
       - name: Resolve Top-Hit Links
         continue-on-error: true
-        run: python -m links.resolve_links.py --min-score 7 --limit 25
+        run: python -m links.resolve_links --min-score 7 --limit 25
 
       - name: Rebuild Index
         if: always()
         continue-on-error: true
-        run: python -m pipeline.build_index.py
+        run: python -m pipeline.build_index
 
       - name: Save Database and Summaries
         if: always() # Ensures this runs even if the pipeline hits an error
