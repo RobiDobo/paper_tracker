@@ -1,0 +1,36 @@
+[
+  {"match": "CNN-Based Surrogate Prediction", "group": "fp", "min": 0, "max": 2},
+  {"match": "Discrete Dielectric Coatings", "group": "fp", "min": 0, "max": 2},
+  {"match": "Wireless Reconfigurable Metasurface", "group": "fp", "min": 0, "max": 2},
+  {"match": "MRI-Linac", "group": "fp", "min": 0, "max": 2},
+  {"match": "Advancing Brain-Machine Interfaces", "group": "fp", "min": 0, "max": 2},
+  {"match": "Wireless Capsule Endoscope", "group": "fp", "min": 0, "max": 2},
+  {"match": "Breast Cancer Detection", "group": "fp", "min": 0, "max": 2},
+  {"match": "MICEV", "group": "fp", "min": 0, "max": 2},
+  {"match": "CSI-free Rotary Antenna Beamforming", "group": "fp", "min": 0, "max": 2},
+  {"match": "Rydberg Atomic RF Sensor-based Quantum Radar", "group": "fp", "min": 0, "max": 0},
+  {"match": "RydIQule Version 2", "group": "fp", "min": 0, "max": 0},
+
+  {"match": "sar reduction techniques for wearable application", "group": "boundary", "min": 1, "max": 4},
+  {"match": "self-calibrating SI-traceable broadband Rydberg", "group": "boundary", "min": 2, "max": 4},
+  {"match": "Rydberg Atomic Receiver for Wireless Physical Layer", "group": "boundary", "min": 1, "max": 4},
+  {"match": "BodySense: An Expandable and Wearable-Sized Wireless Evaluation Platform", "group": "boundary", "min": 1, "max": 4},
+  {"match": "Electronics-free, ultra-low-power, wearable sensor chip", "group": "boundary", "min": 0, "max": 3},
+  {"match": "Characterization of Near-Field Sub-Regions For Phased-Array Antennas", "group": "boundary", "min": 0, "max": 4},
+
+  {"match": "Sitara: Spectrum Measurement Goes Mobile", "group": "gem", "min": 6, "max": 9},
+  {"match": "Field-Deployable RF Capture System", "group": "gem", "min": 7, "max": 9},
+  {"match": "Spyglass: Directional Spectrum Sensing", "group": "gem", "min": 6, "max": 8},
+  {"match": "Multitaper-Based Post-Processing of Compact Antenna Responses", "group": "gem", "min": 5, "max": 8},
+  {"match": "Efficient Uncertainty Evaluation of Vector Network Analyser", "group": "gem", "min": 4, "max": 7},
+  {"match": "Cross-Correlation Periodograms with Decaying Noise Floor", "group": "gem", "min": 4, "max": 7},
+  {"match": "Gaussian Process-based Spatial Reconstruction of Electromagnetic", "group": "gem", "min": 5, "max": 8},
+  {"match": "Flexible Wideband Filtering Monopole Antenna", "group": "gem", "min": 3, "max": 6},
+  {"match": "Multi-frequency antenna for quasi-isotropic radiator", "group": "gem", "min": 2, "max": 5},
+  {"match": "eWake: A Novel Architecture for Semi-Active Wake-Up Radios", "group": "gem", "min": 3, "max": 6},
+
+  {"match": "Optimal Frequency Domain Configuration to Accurately Record WiFi Exposure", "group": "tier1", "min": 8, "max": 10},
+  {"match": "Device-Referred Channel Sounding With Commodity Wi-Fi Receivers", "group": "tier1", "min": 6, "max": 9},
+  {"match": "Assessment of Radio-Frequency Radiation Exposure Level from Selected Mobile Base Stations", "group": "tier1", "min": 6, "max": 9},
+  {"match": "Gaussian process based approach for validation of multi-variable measurement systems", "group": "tier1", "min": 5, "max": 8}
+]
