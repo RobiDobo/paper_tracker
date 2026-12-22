@@ -28,7 +28,7 @@ def main():
 
         print(f"\n🔄 Starting New Loop (Elapsed time: {int((time.time() - start_time)/60)} mins)")
 
-        agent_success = run_script("pipeline.agent_queries.py")
+        agent_success = run_script("pipeline.agent_queries")
         if not agent_success:
             print("🛑 Agent failed. We are likely completely out of API keys for today.")
             print("🛑 Stopping the pipeline to save GitHub Action minutes.")
