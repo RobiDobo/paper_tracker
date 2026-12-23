@@ -1,4 +1,4 @@
-abs:"peak detection" OR abs:"envelope detection" OR abs:"logarithmic amplifier" OR abs:"RMS detector"
-abs:"spectral estimation" OR abs:"frequency-selective" OR abs:"power spectral density" OR abs:"FFT-based"
-abs:"digital signal processing" OR abs:"embedded system" OR abs:"real-time processing" OR abs:"sample rate"
-(personal dosimeter OR wearable sensor) AND (RF exposure OR electromagnetic field) AND (hardware OR circuit OR instrumentation)
+abs:"uncertainty analysis" OR abs:"calibration" OR abs:"metrology" AND abs:"E-field probe" OR abs:"antenna characterization"
+abs:"microwave" OR abs:"radio frequency" AND abs:"measurement traceability" OR abs:"VNA calibration" OR abs:"sensor calibration"
+abs:"dosimeter" OR abs:"exposure" AND abs:"calibration" OR abs:"uncertainty budget" OR abs:"near-field measurement"
+(personal dosimeter OR wearable sensor) AND (calibration OR metrology OR uncertainty) AND (radio frequency OR electromagnetic field)
