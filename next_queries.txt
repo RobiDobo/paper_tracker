@@ -1,4 +1,4 @@
-abs:"uncertainty analysis" OR abs:"calibration" OR abs:"metrology" AND abs:"E-field probe" OR abs:"antenna characterization"
-abs:"microwave" OR abs:"radio frequency" AND abs:"measurement traceability" OR abs:"VNA calibration" OR abs:"sensor calibration"
-abs:"dosimeter" OR abs:"exposure" AND abs:"calibration" OR abs:"uncertainty budget" OR abs:"near-field measurement"
-(personal dosimeter OR wearable sensor) AND (calibration OR metrology OR uncertainty) AND (radio frequency OR electromagnetic field)
+abs:"compressive sensing" OR abs:"multitaper" OR abs:"spectral estimation" OR abs:"deconvolution"
+abs:"Bayesian inference" OR abs:"Gaussian process" OR abs:"signal reconstruction" OR abs:"interpolation"
+abs:"frequency domain" OR abs:"peak detection" OR abs:"power spectral density" OR abs:"digital signal processing"
+"wearable" AND "dosimeter" AND "radiofrequency" AND "sensor" AND "measurement"
