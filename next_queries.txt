@@ -1,4 +1,4 @@
-abs:"compressive sensing" OR abs:"multitaper" OR abs:"spectral estimation" OR abs:"deconvolution"
-abs:"Bayesian inference" OR abs:"Gaussian process" OR abs:"signal reconstruction" OR abs:"interpolation"
-abs:"frequency domain" OR abs:"peak detection" OR abs:"power spectral density" OR abs:"digital signal processing"
-"wearable" AND "dosimeter" AND "radiofrequency" AND "sensor" AND "measurement"
+abs:"dosimeter" OR abs:"E-field probe" AND abs:"calibration" OR abs:"uncertainty"
+abs:"RF power sensor" OR abs:"bolometer" AND abs:"traceability" OR abs:"metrology"
+abs:"antenna" AND abs:"near-field" AND abs:"measurement" OR abs:"reverberation chamber"
+(wearable OR personal) AND (dosimeter OR "exposure assessment") AND (radiofrequency OR EMF) AND (sensor OR hardware)
