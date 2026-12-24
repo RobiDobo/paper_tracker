@@ -1,4 +1,4 @@
-abs:"dosimeter" OR abs:"E-field probe" AND abs:"calibration" OR abs:"uncertainty"
-abs:"RF power sensor" OR abs:"bolometer" AND abs:"traceability" OR abs:"metrology"
-abs:"antenna" AND abs:"near-field" AND abs:"measurement" OR abs:"reverberation chamber"
-(wearable OR personal) AND (dosimeter OR "exposure assessment") AND (radiofrequency OR EMF) AND (sensor OR hardware)
+abs:"uncertainty analysis" OR abs:"calibration" OR abs:"traceability" OR abs:"metrology" AND abs:"E-field" OR abs:"dosimetry"
+abs:"sensor calibration" OR abs:"measurement accuracy" OR abs:"antenna characterization" AND abs:"radio frequency" OR abs:"electromagnetic exposure"
+abs:"calibration algorithm" OR abs:"error budget" OR abs:"reverberation chamber" OR abs:"standardized measurement" AND abs:"RF" OR abs:"EMF"
+(mesh:"Radiometry/instrumentation" OR mesh:"Electromagnetic Fields/adverse effects") AND (("personal exposure" OR "dosimeter") AND ("calibration" OR "measurement accuracy"))
