@@ -1,4 +1,4 @@
-abs:"body-worn" OR abs:"wearable" OR abs:"human-body" AND abs:"antenna" OR abs:"sensor-array" AND abs:"RF" OR abs:"EMF"
-abs:"broadband" OR abs:"multi-band" OR abs:"Vivaldi" AND abs:"antenna" AND abs:"dosimeter" OR abs:"exposure" OR abs:"field-strength"
-abs:"miniaturized" OR abs:"flexible" OR abs:"conformal" AND abs:"antenna" OR abs:"sensor" AND abs:"near-field" OR abs:"electromagnetic"
-( "wearable" OR "personal" ) AND ( "dosimeter" OR "sensor" ) AND ( "radiofrequency" OR "electromagnetic" ) AND ( "antenna" )
+abs:"frequency-selective" OR abs:"multitaper" OR abs:"compressive sensing" OR abs:"peak detection"
+abs:"signal processing" OR abs:"RMS detection" OR abs:"logarithmic amplifier" OR abs:"spectrum sensing"
+abs:"calibration algorithm" OR abs:"measurement uncertainty" OR abs:"uncertainty budget" OR abs:"embedded signal processing"
+(title_abstract:"personal dosimeter" OR title_abstract:"RF exposure") AND (title_abstract:"wearable" OR title_abstract:"hardware") AND (title_abstract:"monitoring")
