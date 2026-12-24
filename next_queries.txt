@@ -1,4 +1,4 @@
-abs:"uncertainty analysis" OR abs:"calibration" OR abs:"metrology" OR abs:"field probe"
-abs:"near-field" OR abs:"antenna characterization" OR abs:"reverberation chamber" OR abs:"measurement validation"
-abs:"RF power sensor" OR abs:"bolometer" OR abs:"vector network analyzer" OR abs:"calibration algorithm"
-"wearable" AND ("exposure assessment" OR "dosimetry" OR "electromagnetic field") AND ("hardware" OR "sensor")
+abs:"body-worn" OR abs:"wearable" OR abs:"human-body" AND abs:"antenna" OR abs:"sensor-array" AND abs:"RF" OR abs:"EMF"
+abs:"broadband" OR abs:"multi-band" OR abs:"Vivaldi" AND abs:"antenna" AND abs:"dosimeter" OR abs:"exposure" OR abs:"field-strength"
+abs:"miniaturized" OR abs:"flexible" OR abs:"conformal" AND abs:"antenna" OR abs:"sensor" AND abs:"near-field" OR abs:"electromagnetic"
+( "wearable" OR "personal" ) AND ( "dosimeter" OR "sensor" ) AND ( "radiofrequency" OR "electromagnetic" ) AND ( "antenna" )
