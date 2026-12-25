@@ -1,4 +1,4 @@
-abs:"frequency-selective" OR abs:"multitaper" OR abs:"compressive sensing" OR abs:"peak detection"
-abs:"signal processing" OR abs:"RMS detection" OR abs:"logarithmic amplifier" OR abs:"spectrum sensing"
-abs:"calibration algorithm" OR abs:"measurement uncertainty" OR abs:"uncertainty budget" OR abs:"embedded signal processing"
-(title_abstract:"personal dosimeter" OR title_abstract:"RF exposure") AND (title_abstract:"wearable" OR title_abstract:"hardware") AND (title_abstract:"monitoring")
+abs:"broadband antenna" OR abs:"Vivaldi antenna" OR abs:"fractal antenna" OR abs:"circularly polarized antenna"
+abs:"near-field measurement" OR abs:"EMF dosimeter" OR abs:"E-field probe" OR abs:"antenna array"
+abs:"rectenna" OR abs:"RF energy harvesting" OR abs:"planar antenna" OR abs:"printed antenna"
+"wearable" AND "exposure assessment" AND "radiofrequency" AND "sensor"
