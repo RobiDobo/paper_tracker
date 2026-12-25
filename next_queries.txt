@@ -1,4 +1,4 @@
-abs:"antenna calibration" OR abs:"probe calibration" OR abs:"uncertainty evaluation"
-abs:"isotropically responsive" OR abs:"electric field probe" OR abs:"dosimetric probe"
-abs:"vector network analyzer calibration" OR abs:"measurement uncertainty" OR abs:"metrological traceability"
-(ABSTRACT:"personal dosimeter" OR ABSTRACT:"EMF dosimeter" OR ABSTRACT:"wearable dosimeter") AND (ABSTRACT:"radiofrequency" OR ABSTRACT:"electromagnetic field" OR ABSTRACT:"SAR")
+abs:"spectrum sensing" OR abs:"radio frequency" OR abs:"energy detection" OR abs:"cyclostationary"
+abs:"digital signal processing" OR abs:"peak detector" OR abs:"log detector" OR abs:"envelope detector"
+abs:"software defined radio" OR abs:"compressive sensing" OR abs:"fast fourier transform" OR abs:"spectrum analyzer"
+ABSTRACT_MESH:"Electromagnetic Fields/instrumentation" OR TITLE_ABST:"personal dosimeter" OR TITLE_ABST:"wearable rf sensor" OR TITLE_ABST:"rf radiation monitoring"
