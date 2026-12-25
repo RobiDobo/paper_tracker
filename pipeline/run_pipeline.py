@@ -23,7 +23,7 @@ def main():
 
     while True:
         if time.time() - start_time > MAX_RUN_TIME_SECONDS:
-            print("\n⏰ 5.5 Hours reached. Stopping pipeline to save state and avoid GitHub timeout.")
+            print("\n⏰ 1 hour 45 minutes reached. Stopping pipeline to save state and avoid GitHub timeout.")
             break
 
         print(f"\n🔄 Starting New Loop (Elapsed time: {int((time.time() - start_time)/60)} mins)")
