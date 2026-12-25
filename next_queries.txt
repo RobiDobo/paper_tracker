@@ -1,4 +1,4 @@
-abs:"broadband antenna" OR abs:"Vivaldi antenna" OR abs:"fractal antenna" OR abs:"circularly polarized antenna"
-abs:"near-field measurement" OR abs:"EMF dosimeter" OR abs:"E-field probe" OR abs:"antenna array"
-abs:"rectenna" OR abs:"RF energy harvesting" OR abs:"planar antenna" OR abs:"printed antenna"
-"wearable" AND "exposure assessment" AND "radiofrequency" AND "sensor"
+abs:"vector network analyzer" OR abs:"calibration standard" OR abs:"power sensor" OR abs:"microcalorimeter"
+abs:"uncertainty budget" OR abs:"electromagnetic field probe" OR abs:"specific absorption rate" OR abs:"isotropic antenna"
+abs:"antenna calibration" OR abs:"field-deployable" OR abs:"amplitude calibration" OR abs:"spatial sampling"
+ABSTRACT:"electromagnetic field" AND ABSTRACT:"dosimeter" AND ABSTRACT:"wearable" AND ABSTRACT:"calibration"
