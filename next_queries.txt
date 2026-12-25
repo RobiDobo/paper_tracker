@@ -1,4 +1,4 @@
-abs:"vector network analyzer" OR abs:"calibration standard" OR abs:"power sensor" OR abs:"microcalorimeter"
-abs:"uncertainty budget" OR abs:"electromagnetic field probe" OR abs:"specific absorption rate" OR abs:"isotropic antenna"
-abs:"antenna calibration" OR abs:"field-deployable" OR abs:"amplitude calibration" OR abs:"spatial sampling"
-ABSTRACT:"electromagnetic field" AND ABSTRACT:"dosimeter" AND ABSTRACT:"wearable" AND ABSTRACT:"calibration"
+abs:"antenna calibration" OR abs:"probe calibration" OR abs:"uncertainty evaluation"
+abs:"isotropically responsive" OR abs:"electric field probe" OR abs:"dosimetric probe"
+abs:"vector network analyzer calibration" OR abs:"measurement uncertainty" OR abs:"metrological traceability"
+(ABSTRACT:"personal dosimeter" OR ABSTRACT:"EMF dosimeter" OR ABSTRACT:"wearable dosimeter") AND (ABSTRACT:"radiofrequency" OR ABSTRACT:"electromagnetic field" OR ABSTRACT:"SAR")
