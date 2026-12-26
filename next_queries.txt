@@ -1,4 +1,4 @@
-abs:"wearable" AND abs:"RF" AND (abs:"dosimeter" OR abs:"exposure" OR abs:"energy harvesting")
-abs:"flexible" AND abs:"antenna" AND (abs:"on-body" OR abs:"sensor" OR abs:"RF-to-DC")
-abs:"low-power" AND abs:"RF" AND (abs:"monitoring" OR abs:"integrated circuit" OR abs:"front-end")
-(TITLE:"wearable" OR TITLE:"dosimeter") AND (TITLE:"RF" OR TITLE:"EMF") AND (TITLE:"sensor" OR TITLE:"hardware")
+abs:"spectrum sensing" OR abs:"compressed sensing" OR abs:"sub-Nyquist sampling" OR abs:"cyclostationary feature detection"
+abs:"digital signal processing" OR abs:"peak detector" OR abs:"envelope detector" OR abs:"logarithmic amplifier"
+abs:"software defined radio" OR abs:"real-time spectrum analysis" OR abs:"fast Fourier transform" OR abs:"FPGA signal processing"
+TITLE_ABS_KEYWORD:"wearable dosimeter" OR TITLE_ABS_KEYWORD:"personal exposure meter" OR TITLE_ABS_KEYWORD:"RF EMF monitoring" OR TITLE_ABS_KEYWORD:"electromagnetic field sensor"
