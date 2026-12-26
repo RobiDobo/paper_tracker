@@ -1,4 +1,4 @@
-abs:"spectrum sensing" OR abs:"radio frequency" OR abs:"energy detection" OR abs:"cyclostationary"
-abs:"digital signal processing" OR abs:"peak detector" OR abs:"log detector" OR abs:"envelope detector"
-abs:"software defined radio" OR abs:"compressive sensing" OR abs:"fast fourier transform" OR abs:"spectrum analyzer"
-ABSTRACT_MESH:"Electromagnetic Fields/instrumentation" OR TITLE_ABST:"personal dosimeter" OR TITLE_ABST:"wearable rf sensor" OR TITLE_ABST:"rf radiation monitoring"
+abs:"wearable" OR abs:"flexible antenna" OR abs:"energy harvesting" OR abs:"low-power IoT"
+abs:"body-worn" OR abs:"wearable sensor" OR abs:"textile antenna" OR abs:"power management integrated circuit"
+abs:"personal exposure" OR abs:"dosimeter" OR abs:"electromagnetic exposure" OR abs:"wearable device"
+TITLE_ABS_KEY("wearable dosimeter" OR "personal RF exposure" OR "body-worn EMF sensor" OR "electromagnetic field monitoring")
