@@ -1,4 +1,4 @@
-abs:"RF dosimetry" OR abs:"personal exposure" OR abs:"EMF monitoring" AND abs:"digital signal processing" OR abs:"peak detection"
-abs:"spectral analysis" OR abs:"power estimation" OR abs:"signal classification" AND abs:"embedded system" OR abs:"real-time processing"
-abs:"radio frequency" OR abs:"electromagnetic field" AND abs:"RMS detector" OR abs:"adaptive filtering" OR abs:"algorithm"
-"wearable" AND "dosimeter" AND "hardware" AND "signal processing"
+abs:"compressed sensing" OR abs:"compressive sampling" OR abs:"sparse signal reconstruction"
+abs:"spectral estimation" OR abs:"power spectral density" OR abs:"peak detection algorithm"
+abs:"embedded signal processing" OR abs:"digital signal processor" OR abs:"real-time spectrum analysis"
+(TI:"dosimeter" OR AB:"dosimeter") AND (TI:"wearable" OR AB:"wearable") AND (TI:"sensor" OR AB:"sensor") AND (TI:"hardware" OR AB:"hardware")
