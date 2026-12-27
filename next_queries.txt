@@ -1,4 +1,4 @@
-abs:"compressed sensing" OR abs:"compressive sampling" OR abs:"sparse signal reconstruction"
-abs:"spectral estimation" OR abs:"power spectral density" OR abs:"peak detection algorithm"
-abs:"embedded signal processing" OR abs:"digital signal processor" OR abs:"real-time spectrum analysis"
-(TI:"dosimeter" OR AB:"dosimeter") AND (TI:"wearable" OR AB:"wearable") AND (TI:"sensor" OR AB:"sensor") AND (TI:"hardware" OR AB:"hardware")
+abs:"spectrum sensing" OR abs:"radio frequency interference" OR abs:"dynamic spectrum monitoring"
+abs:"signal processing" OR abs:"peak detection" OR abs:"RF capture system"
+abs:"software defined radio" OR abs:"spatial reconstruction" OR abs:"electromagnetic fields"
+ABSTRACT_MESH:"Electromagnetic Fields" AND (ABSTRACT_MESH:"Wearable Electronic Devices" OR ABSTRACT_MESH:"Radiation Monitoring")
