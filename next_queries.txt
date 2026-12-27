@@ -1,4 +1,4 @@
-abs:"spectrum sensing" OR abs:"compressed sensing" OR abs:"sub-Nyquist sampling" OR abs:"cyclostationary feature detection"
-abs:"digital signal processing" OR abs:"peak detector" OR abs:"envelope detector" OR abs:"logarithmic amplifier"
-abs:"software defined radio" OR abs:"real-time spectrum analysis" OR abs:"fast Fourier transform" OR abs:"FPGA signal processing"
-TITLE_ABS_KEYWORD:"wearable dosimeter" OR TITLE_ABS_KEYWORD:"personal exposure meter" OR TITLE_ABS_KEYWORD:"RF EMF monitoring" OR TITLE_ABS_KEYWORD:"electromagnetic field sensor"
+abs:"peak detection" OR abs:"RMS detector" OR abs:"log-detector" OR abs:"spectrum sensing"
+abs:"digital signal processing" OR abs:"embedded DSP" OR abs:"fast Fourier transform" OR abs:"compressive sensing"
+abs:"radio frequency" OR abs:"spectrum analysis" OR abs:"signal processing" OR abs:"power measurement"
+(ABSTRACT_sm:("wearable dosimeter" OR "personal exposure" OR "electromagnetic field") AND ABSTRACT_sm:("hardware" OR "sensor" OR "metrology"))
