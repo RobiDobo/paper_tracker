@@ -1,4 +1,4 @@
-abs:"spectrum sensing" OR abs:"radio frequency interference" OR abs:"dynamic spectrum monitoring"
-abs:"signal processing" OR abs:"peak detection" OR abs:"RF capture system"
-abs:"software defined radio" OR abs:"spatial reconstruction" OR abs:"electromagnetic fields"
-ABSTRACT_MESH:"Electromagnetic Fields" AND (ABSTRACT_MESH:"Wearable Electronic Devices" OR ABSTRACT_MESH:"Radiation Monitoring")
+abs:"wearable antenna" OR abs:"compact antenna array" OR abs:"flexible antenna" OR abs:"broadband antenna"
+abs:"patch antenna" OR abs:"sensor array" OR abs:"Vivaldi antenna" OR abs:"metamaterial antenna"
+abs:"miniature antenna" OR abs:"electrically small antenna" OR abs:"multiband antenna" OR abs:"printed antenna"
+PUB_TYPE:"Journal Article" AND (ABS:"wearable dosimeter" OR ABS:"personal exposure meter" OR ABS:"electromagnetic field sensor" OR ABS:"RF dosimeter hardware")
