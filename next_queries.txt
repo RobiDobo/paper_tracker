@@ -1,4 +1,4 @@
-abs:"wearable antenna" OR abs:"compact antenna array" OR abs:"flexible antenna" OR abs:"broadband antenna"
-abs:"patch antenna" OR abs:"sensor array" OR abs:"Vivaldi antenna" OR abs:"metamaterial antenna"
-abs:"miniature antenna" OR abs:"electrically small antenna" OR abs:"multiband antenna" OR abs:"printed antenna"
-PUB_TYPE:"Journal Article" AND (ABS:"wearable dosimeter" OR ABS:"personal exposure meter" OR ABS:"electromagnetic field sensor" OR ABS:"RF dosimeter hardware")
+abs:"wearable" AND abs:"dosimeter" AND (abs:"RF" OR abs:"electromagnetic") AND abs:"energy harvesting"
+abs:"low-power" AND abs:"sensor" AND (abs:"RF exposure" OR abs:"EMF measurement") AND abs:"antenna"
+abs:"wearable" AND abs:"EMF" AND (abs:"calibration" OR abs:"metrology") AND abs:"integrated circuit"
+(TITLE:"wearable" OR TITLE:"dosimeter") AND (TITLE:"sensor" OR TITLE:"hardware") AND (exposure OR RF) AND ("low-power" OR "energy harvesting")
