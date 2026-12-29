@@ -1,4 +1,4 @@
-abs:"wearable" OR abs:"dosimeter" OR abs:"personal exposure" AND abs:"low-power" OR abs:"energy-efficient"
-abs:"flexible antenna" OR abs:"RF sensor" OR abs:"wearable hardware" AND abs:"EMF monitoring"
-abs:"power management" OR abs:"battery-less" OR abs:"energy harvesting" AND abs:"RF sensing"
-wearable AND (dosimeter OR "exposure assessment") AND (hardware OR "low-power" OR sensor)
+abs:"spectrum sensing" OR abs:"radio frequency" OR abs:"power detector"
+abs:"digital signal processing" OR abs:"peak detection" OR abs:"fast Fourier transform"
+abs:"software defined radio" OR abs:"RF measurement" OR abs:"spectrum monitoring"
+(ABSTRACT:"dosimeter" OR ABSTRACT:"personal exposure") AND (ABSTRACT:"wearable" OR ABSTRACT:"radio frequency")
