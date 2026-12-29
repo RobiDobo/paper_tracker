@@ -1,4 +1,4 @@
-abs:"wearable" OR abs:"flexible antenna" OR abs:"energy harvesting" OR abs:"body-worn"
-abs:"low-power" OR abs:"wearable sensor" OR abs:"power management" OR abs:"miniaturized"
-abs:"textile antenna" OR abs:"flexible electronics" OR abs:"wearable device" OR abs:"biosensor"
-TITLE_ABS_KEY:"wearable" AND (TITLE_ABS_KEY:"dosimeter" OR TITLE_ABS_KEY:"electromagnetic field" OR TITLE_ABS_KEY:"exposure")
+abs:"wearable" OR abs:"dosimeter" OR abs:"personal exposure" AND abs:"low-power" OR abs:"energy-efficient"
+abs:"flexible antenna" OR abs:"RF sensor" OR abs:"wearable hardware" AND abs:"EMF monitoring"
+abs:"power management" OR abs:"battery-less" OR abs:"energy harvesting" AND abs:"RF sensing"
+wearable AND (dosimeter OR "exposure assessment") AND (hardware OR "low-power" OR sensor)
