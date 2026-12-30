@@ -1,4 +1,4 @@
-abs:"metrology" OR abs:"calibration" OR abs:"uncertainty" OR abs:"microcalorimeter"
-abs:"antenna calibration" OR abs:"power sensor" OR abs:"E-field probe" OR abs:"measurement uncertainty"
-abs:"dosimeter" OR abs:"electromagnetic field exposure" OR abs:"specific absorption rate" OR abs:"RF measurement"
-(ABSTRACT:"personal RF dosimeter" OR ABSTRACT:"electromagnetic field exposure" OR ABSTRACT:"radiofrequency radiation") AND (ABSTRACT:"wearable" OR ABSTRACT:"sensor" OR ABSTRACT:"dosimetry")
+abs:"wearable" OR abs:"flexible" OR abs:"body-worn" AND abs:"dosimeter" OR abs:"E-field" AND abs:"radio-frequency"
+abs:"low-power" OR abs:"energy-harvesting" AND abs:"spectrum-sensing" OR abs:"RF-sensing" AND abs:"wearable"
+abs:"antenna-in-package" OR abs:"miniaturized-antenna" AND abs:"on-body" OR abs:"personal-exposure" AND abs:"metrology"
+(title:"wearable" OR title:"sensor") AND (title:"dosimeter" OR title:"RF") AND (mesh:"Monitoring, Physiologic" OR mesh:"Equipment Design")
