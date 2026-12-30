@@ -1,4 +1,4 @@
-abs:"spectrum sensing" OR abs:"radio frequency" OR abs:"power detector"
-abs:"digital signal processing" OR abs:"peak detection" OR abs:"fast Fourier transform"
-abs:"software defined radio" OR abs:"RF measurement" OR abs:"spectrum monitoring"
-(ABSTRACT:"dosimeter" OR ABSTRACT:"personal exposure") AND (ABSTRACT:"wearable" OR ABSTRACT:"radio frequency")
+abs:"metrology" OR abs:"calibration" OR abs:"uncertainty" OR abs:"microcalorimeter"
+abs:"antenna calibration" OR abs:"power sensor" OR abs:"E-field probe" OR abs:"measurement uncertainty"
+abs:"dosimeter" OR abs:"electromagnetic field exposure" OR abs:"specific absorption rate" OR abs:"RF measurement"
+(ABSTRACT:"personal RF dosimeter" OR ABSTRACT:"electromagnetic field exposure" OR ABSTRACT:"radiofrequency radiation") AND (ABSTRACT:"wearable" OR ABSTRACT:"sensor" OR ABSTRACT:"dosimetry")
