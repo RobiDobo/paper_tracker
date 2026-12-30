@@ -1,4 +1,4 @@
-abs:"wearable" OR abs:"flexible" OR abs:"body-worn" AND abs:"dosimeter" OR abs:"E-field" AND abs:"radio-frequency"
-abs:"low-power" OR abs:"energy-harvesting" AND abs:"spectrum-sensing" OR abs:"RF-sensing" AND abs:"wearable"
-abs:"antenna-in-package" OR abs:"miniaturized-antenna" AND abs:"on-body" OR abs:"personal-exposure" AND abs:"metrology"
-(title:"wearable" OR title:"sensor") AND (title:"dosimeter" OR title:"RF") AND (mesh:"Monitoring, Physiologic" OR mesh:"Equipment Design")
+abs:"bowtie antenna" OR abs:"Vivaldi antenna" OR abs:"wearable antenna"
+abs:"broadband antenna" OR abs:"antenna array" OR abs:"electrically small antenna"
+abs:"flexible antenna" OR abs:"dual-polarised antenna" OR abs:"impedance matching"
+ABSTRACT:"personal exposure" AND ABSTRACT:"dosimeter" AND ABSTRACT:"radiofrequency"
