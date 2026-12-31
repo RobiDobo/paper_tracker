@@ -1,4 +1,4 @@
-abs:"bowtie antenna" OR abs:"Vivaldi antenna" OR abs:"wearable antenna"
-abs:"broadband antenna" OR abs:"antenna array" OR abs:"electrically small antenna"
-abs:"flexible antenna" OR abs:"dual-polarised antenna" OR abs:"impedance matching"
-ABSTRACT:"personal exposure" AND ABSTRACT:"dosimeter" AND ABSTRACT:"radiofrequency"
+abs:"wearable RF dosimeter" OR abs:"personal EMF monitor" OR abs:"flexible antenna sensor"
+abs:"low-power radio frequency energy harvesting" OR abs:"wearable electromagnetic sensor" OR abs:"miniaturized RF probe"
+abs:"wearable iot sensor power management" OR abs:"flexible electronics RF telemetry" OR abs:"sub-GHz wearable antenna"
+SRC:"MED" AND ( "wearable RF sensor" OR "personal EMF dosimeter" OR "electromagnetic field exposure monitor" )
