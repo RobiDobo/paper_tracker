@@ -1,4 +1,4 @@
-abs:"wearable RF dosimeter" OR abs:"personal EMF monitor" OR abs:"flexible antenna sensor"
-abs:"low-power radio frequency energy harvesting" OR abs:"wearable electromagnetic sensor" OR abs:"miniaturized RF probe"
-abs:"wearable iot sensor power management" OR abs:"flexible electronics RF telemetry" OR abs:"sub-GHz wearable antenna"
-SRC:"MED" AND ( "wearable RF sensor" OR "personal EMF dosimeter" OR "electromagnetic field exposure monitor" )
+abs:"peak detection" OR abs:"RMS measurement" OR abs:"logarithmic amplifier" OR abs:"envelope detection"
+abs:"spectral analysis" OR abs:"multitaper" OR abs:"frequency-selective" OR abs:"embedded signal processing"
+abs:"calibration algorithm" OR abs:"error budget" OR abs:"measurement uncertainty" OR abs:"field reconstruction"
+"personal dosimeter" AND "wearable" AND ("signal processing" OR "RF exposure" OR "measurement system")
