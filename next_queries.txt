@@ -1,4 +1,4 @@
-abs:"RF dosimetry" OR abs:"personal exposure" OR abs:"EMF measurement" AND abs:"signal processing" OR abs:"peak detection" OR abs:"RMS detection"
-abs:"spectrum sensing" OR abs:"sub-6 GHz" OR abs:"mmWave measurement" AND abs:"algorithm" OR abs:"digital signal processing" OR abs:"automated calibration"
-abs:"wearable sensor" OR abs:"body-worn" OR abs:"dosimeter" AND abs:"signal acquisition" OR abs:"data processing" OR abs:"low-power DSP"
-"personal" AND "dosimeter" AND "wearable" AND "signal processing" AND "radio frequency"
+abs:"broadband antenna" OR abs:"flexible antenna" OR abs:"vivaldi antenna" OR abs:"patch antenna"
+abs:"sensor array" OR abs:"antenna array" OR abs:"isotropic antenna" OR abs:"multiband antenna"
+abs:"electromagnetic probe" OR abs:"near-field probe" OR abs:"planar antenna" OR abs:"miniaturized antenna"
+ABSTRACT:"wearable antenna" OR ABSTRACT:"personal dosimeter" OR ABSTRACT:"EMF sensor" OR ABSTRACT:"radiofrequency exposure"

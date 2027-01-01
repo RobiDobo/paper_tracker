@@ -1,6 +1,6 @@
 # Paper Tracker Index
 
-Updated: `2027-01-01 14:11` | Scored summaries: **1426** | 9-10: **2** | 7-8: **27** | 5-6: **41** | 1-4: **1356**
+Updated: `2027-01-01 23:47` | Scored summaries: **1427** | 9-10: **2** | 7-8: **27** | 5-6: **41** | 1-4: **1357**
 
 ## Category Breakdown
 
@@ -12,7 +12,7 @@ Updated: `2027-01-01 14:11` | Scored summaries: **1426** | 9-10: **2** | 7-8: **
 | Receivers, SDR & Detectors | 106 | `summaries/04_receivers_sdr_detectors/` |
 | Low-Power Sensors & Harvesting | 52 | `summaries/05_low_power_sensors_harvesting/` |
 | General RF & Wireless | 19 | `summaries/06_general_rf_wireless/` |
-| Unrelated / Noise | 1080 | `summaries/07_unrelated_noise/` |
+| Unrelated / Noise | 1081 | `summaries/07_unrelated_noise/` |
 
 ## Top Matches — Score 7-10 (29)
 
@@ -422,13 +422,13 @@ Updated: `2027-01-01 14:11` | Scored summaries: **1426** | 9-10: **2** | 7-8: **
 | 1/10 | [Time-resolved sensing of electromagnetic fields with single-electron interferometry](summaries/06_general_rf_wireless/summary_Time-resolved_sensing_of_electromagnetic_fields_wi.pdf.md) | 2026-11-22 | [cap:is_rydberg_quantum] Quantum electronic interferometer for cryogenic RF sensing at 30 mK; zero relevance to room-temperature ambient personal RF dosimeters. |
 | 1/10 | [Learning from Radio using Variational Quantum RF Sensing](summaries/06_general_rf_wireless/summary_Learning_from_Radio_using_Variational_Quantum_RF_S.pdf.md) | 2026-11-22 | [cap:is_rydberg_quantum] Quantum RF sensing framework using a 10-qubit probe and ray-traced simulation for localization, lacking personal dosimeter hardware or exposure metrics. |
 | 1/10 | [Enhanced Atomic Magnetometry with a Pinched Spin State](summaries/06_general_rf_wireless/summary_Enhanced_Atomic_Magnetometry_with_a_Pinched_Spin_S.pdf.md) | 2026-11-21 | Atomic magnetometry for ultra-sensitive magnetic field detection; irrelevant to ambient RF dosimetry, SDR logging, or body-worn EMF exposure. |
-| 1/10 | [Weak Magnetic Sensing via Floquet Driving in an Active Cavity Magnon Coupled System](summaries/07_unrelated_noise/summary_Weak_Magnetic_Sensing_via_Floquet_Driving_in_an_Ac.pdf.md) | 2026-11-21 | [cap:is_rydberg_quantum] Quantum-magnon magnetic sensor for weak magnetic fields, unrelated to ambient RF dosimetry, personal exposure logging, or radio-frequency receiver architec |
+| 1/10 | [Weak Magnetic Sensing via Floquet Driving in an Active Cavity Magnon Coupled System](summaries/06_general_rf_wireless/summary_Weak_Magnetic_Sensing_via_Floquet_Driving_in_an_Ac.pdf.md) | 2026-11-21 | [cap:is_rydberg_quantum] Quantum-magnon magnetic sensor for weak magnetic fields, unrelated to ambient RF dosimetry, personal exposure logging, or radio-frequency receiver architec |
 | 1/10 | [A Solid-State Microwave Magnetometer with Picotesla-Level Sensitivity](summaries/06_general_rf_wireless/summary_A_Solid-State_Microwave_Magnetometer_with_Picotesl.pdf.md) | 2026-11-17 | [cap:is_rydberg_quantum] NV-diamond microwave magnetometer for high-frequency metrology. Rydberg/quantum sensor, irrelevant to personal RF dosimeter engineering. |
 | 1/10 | [Array Antenna Power Pattern Analysis Through Quantum Computing](summaries/06_general_rf_wireless/summary_Array_Antenna_Power_Pattern_Analysis_Through_Quant.pdf.md) | 2026-11-17 | This paper focuses on quantum computational algorithms for antenna pattern synthesis and does not involve RF measurement hardware, dosimetry, or ambient exposure monitoring. |
 
 </details>
 
-<details><summary><strong>Unrelated / Noise (1080)</strong></summary>
+<details><summary><strong>Unrelated / Noise (1081)</strong></summary>
 
 | Score | Paper | Date | Why |
 |---|---|---|---|
@@ -439,6 +439,7 @@ Updated: `2027-01-01 14:11` | Scored summaries: **1426** | 9-10: **2** | 7-8: **
 | 2/10 | [Experimental Evaluation of the Effects of Antenna Radiation Characteristics on Heart Rate Monitoring Radar Systems](summaries/07_unrelated_noise/summary_Experimental_Evaluation_of_the_Effects_of_Antenna_.pdf.md) | 2026-11-29 | Evaluates a bistatic 2.4 GHz radar and antenna configurations for heart rate monitoring, lacking ambient RF exposure logging or dosimeter application. |
 | 2/10 | [Conditional-Hierarchical Open-Set Deep Learning for Robust Radio Signals Intelligence](summaries/07_unrelated_noise/summary_Conditional-Hierarchical_Open-Set_Deep_Learning_fo.pdf.md) | 2026-11-20 | Focuses on edge SDR signal classification and open-set recognition without personal exposure, dosimetric evaluation, or RF metrology metrics. |
 | 2/10 | [Experimental Assessment of A Framework for In-body RF-backscattering Localization](summaries/07_unrelated_noise/summary_Experimental_Assessment_of_A_Framework_for_In-body.pdf.md) | 2026-11-17 | [cap:is_implant_or_inbody] Focuses on in-body backscattering localization using USRPs, missing ambient personal RF exposure logging and dosimeter evaluation criteria. |
+| 1/10 | [Electromagnetically induced transparency and population repump readout of Rydberg states of Cs atoms in a J-scheme](summaries/07_unrelated_noise/summary_Electromagnetically_induced_transparency_and_popul.pdf.md) | 2027-01-01 | [dropped:quantum_rydberg] |
 | 1/10 | [Electric Field Attenuation Techniques for Inductive Wireless Charging of Medical Implants](summaries/07_unrelated_noise/summary_Electric_Field_Attenuation_Techniques_for_Inductiv.pdf.md) | 2027-01-01 | [cap:is_implant_or_inbody,is_tx_sar_reduction_only] Focuses on electric field mitigation and compliance for medical implant wireless power transfer, not receive-only ambient RF dos |
 | 1/10 | [Optimization of Antenna Performance for Global 21-cm Observations and Verification Using Scaled Copies](summaries/07_unrelated_noise/summary_Optimization_of_Antenna_Performance_for_Global_21-.pdf.md) | 2026-12-31 | [dropped:astro_cosmology] |
 | 1/10 | [Antenna Near-Field Reconstruction from Far-Field Data Using Convolutional Neural Networks](summaries/07_unrelated_noise/summary_Antenna_Near-Field_Reconstruction_from_Far-Field_D.pdf.md) | 2026-12-29 | Focuses on antenna near-field reconstruction from far-field data using CNNs, offering no direct personal RF dosimetry or portable receiver architecture. |
