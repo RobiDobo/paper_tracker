@@ -1,4 +1,4 @@
-abs:"peak detection" OR abs:"RMS measurement" OR abs:"logarithmic amplifier" OR abs:"envelope detection"
-abs:"spectral analysis" OR abs:"multitaper" OR abs:"frequency-selective" OR abs:"embedded signal processing"
-abs:"calibration algorithm" OR abs:"error budget" OR abs:"measurement uncertainty" OR abs:"field reconstruction"
-"personal dosimeter" AND "wearable" AND ("signal processing" OR "RF exposure" OR "measurement system")
+abs:"wearable" OR abs:"flexible antenna" OR abs:"energy harvesting" OR abs:"low-power IoT"
+abs:"personal dosimeter" OR abs:"electromagnetic exposure" OR abs:"wearable sensor" OR abs:"RF energy harvesting"
+abs:"flexible electronics" OR abs:"wearable biomedical" OR abs:"ambient RF" OR abs:"miniaturized antenna"
+PUB_YEAR:[2020 TO 2026] AND (EXT_ID_FMT:pmc AND (ABSTRACT:"personal dosimeter" OR ABSTRACT:"electromagnetic dosimeter" OR ABSTRACT:"RF exposure" OR ABSTRACT:"wearable sensor"))
