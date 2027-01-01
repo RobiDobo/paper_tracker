@@ -1,4 +1,4 @@
-abs:"wearable" OR abs:"flexible antenna" OR abs:"energy harvesting" OR abs:"low-power IoT"
-abs:"personal dosimeter" OR abs:"electromagnetic exposure" OR abs:"wearable sensor" OR abs:"RF energy harvesting"
-abs:"flexible electronics" OR abs:"wearable biomedical" OR abs:"ambient RF" OR abs:"miniaturized antenna"
-PUB_YEAR:[2020 TO 2026] AND (EXT_ID_FMT:pmc AND (ABSTRACT:"personal dosimeter" OR ABSTRACT:"electromagnetic dosimeter" OR ABSTRACT:"RF exposure" OR ABSTRACT:"wearable sensor"))
+abs:"RF dosimetry" OR abs:"personal exposure" OR abs:"EMF measurement" AND abs:"signal processing" OR abs:"peak detection" OR abs:"RMS detection"
+abs:"spectrum sensing" OR abs:"sub-6 GHz" OR abs:"mmWave measurement" AND abs:"algorithm" OR abs:"digital signal processing" OR abs:"automated calibration"
+abs:"wearable sensor" OR abs:"body-worn" OR abs:"dosimeter" AND abs:"signal acquisition" OR abs:"data processing" OR abs:"low-power DSP"
+"personal" AND "dosimeter" AND "wearable" AND "signal processing" AND "radio frequency"
