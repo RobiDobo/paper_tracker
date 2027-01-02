@@ -1,6 +1,6 @@
 # Paper Tracker Index
 
-Updated: `2027-01-02 07:04` | Scored summaries: **1427** | 9-10: **2** | 7-8: **27** | 5-6: **41** | 1-4: **1357**
+Updated: `2027-01-02 16:55` | Scored summaries: **1429** | 9-10: **2** | 7-8: **27** | 5-6: **41** | 1-4: **1359**
 
 ## Category Breakdown
 
@@ -12,7 +12,7 @@ Updated: `2027-01-02 07:04` | Scored summaries: **1427** | 9-10: **2** | 7-8: **
 | Receivers, SDR & Detectors | 106 | `summaries/04_receivers_sdr_detectors/` |
 | Low-Power Sensors & Harvesting | 52 | `summaries/05_low_power_sensors_harvesting/` |
 | General RF & Wireless | 19 | `summaries/06_general_rf_wireless/` |
-| Unrelated / Noise | 1081 | `summaries/07_unrelated_noise/` |
+| Unrelated / Noise | 1083 | `summaries/07_unrelated_noise/` |
 
 ## Top Matches — Score 7-10 (29)
 
@@ -428,7 +428,7 @@ Updated: `2027-01-02 07:04` | Scored summaries: **1427** | 9-10: **2** | 7-8: **
 
 </details>
 
-<details><summary><strong>Unrelated / Noise (1081)</strong></summary>
+<details><summary><strong>Unrelated / Noise (1083)</strong></summary>
 
 | Score | Paper | Date | Why |
 |---|---|---|---|
@@ -439,6 +439,8 @@ Updated: `2027-01-02 07:04` | Scored summaries: **1427** | 9-10: **2** | 7-8: **
 | 2/10 | [Experimental Evaluation of the Effects of Antenna Radiation Characteristics on Heart Rate Monitoring Radar Systems](summaries/07_unrelated_noise/summary_Experimental_Evaluation_of_the_Effects_of_Antenna_.pdf.md) | 2026-11-29 | Evaluates a bistatic 2.4 GHz radar and antenna configurations for heart rate monitoring, lacking ambient RF exposure logging or dosimeter application. |
 | 2/10 | [Conditional-Hierarchical Open-Set Deep Learning for Robust Radio Signals Intelligence](summaries/07_unrelated_noise/summary_Conditional-Hierarchical_Open-Set_Deep_Learning_fo.pdf.md) | 2026-11-20 | Focuses on edge SDR signal classification and open-set recognition without personal exposure, dosimetric evaluation, or RF metrology metrics. |
 | 2/10 | [Experimental Assessment of A Framework for In-body RF-backscattering Localization](summaries/07_unrelated_noise/summary_Experimental_Assessment_of_A_Framework_for_In-body.pdf.md) | 2026-11-17 | [cap:is_implant_or_inbody] Focuses on in-body backscattering localization using USRPs, missing ambient personal RF exposure logging and dosimeter evaluation criteria. |
+| 1/10 | [Reducing ADC Sampling Rate with Compressive Sensing](summaries/07_unrelated_noise/summary_Reducing_ADC_Sampling_Rate_with_Compressive_Sensin.pdf.md) | 2027-01-02 | Focuses on compressive sensing and ADC sampling reduction for communications, lacking any exposure, dosimetry, or specific RF receiver logging relevance. |
+| 1/10 | [Highly sensitive measurement of a megahertz rf electric field with a Rydberg-atom sensor](summaries/07_unrelated_noise/summary_Highly_sensitive_measurement_of_a_megahertz_rf_ele.pdf.md) | 2027-01-02 | [dropped:quantum_rydberg] |
 | 1/10 | [Electromagnetically induced transparency and population repump readout of Rydberg states of Cs atoms in a J-scheme](summaries/07_unrelated_noise/summary_Electromagnetically_induced_transparency_and_popul.pdf.md) | 2027-01-01 | [dropped:quantum_rydberg] |
 | 1/10 | [Electric Field Attenuation Techniques for Inductive Wireless Charging of Medical Implants](summaries/07_unrelated_noise/summary_Electric_Field_Attenuation_Techniques_for_Inductiv.pdf.md) | 2027-01-01 | [cap:is_implant_or_inbody,is_tx_sar_reduction_only] Focuses on electric field mitigation and compliance for medical implant wireless power transfer, not receive-only ambient RF dos |
 | 1/10 | [Optimization of Antenna Performance for Global 21-cm Observations and Verification Using Scaled Copies](summaries/07_unrelated_noise/summary_Optimization_of_Antenna_Performance_for_Global_21-.pdf.md) | 2026-12-31 | [dropped:astro_cosmology] |
