@@ -1,4 +1,4 @@
-abs:"broadband antenna" OR abs:"flexible antenna" OR abs:"vivaldi antenna" OR abs:"patch antenna"
-abs:"sensor array" OR abs:"antenna array" OR abs:"isotropic antenna" OR abs:"multiband antenna"
-abs:"electromagnetic probe" OR abs:"near-field probe" OR abs:"planar antenna" OR abs:"miniaturized antenna"
-ABSTRACT:"wearable antenna" OR ABSTRACT:"personal dosimeter" OR ABSTRACT:"EMF sensor" OR ABSTRACT:"radiofrequency exposure"
+abs:"broadband antenna" OR abs:"Vivaldi antenna" OR abs:"sensor array"
+abs:"patch antenna" OR abs:"flexible antenna" OR abs:"antenna design"
+abs:"rectenna" OR abs:"isotropic antenna" OR abs:"multiband antenna"
+"wearable antenna" OR "personal dosimeter" OR "electromagnetic field sensor" OR "SAR sensor"
